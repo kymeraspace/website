@@ -3,12 +3,14 @@
 <head>
 <meta charset="UTF-8"><script src="/kymera-analytics.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Blog | Kymera Group</title>
+<link rel="preload" href="/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/barlow-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<title>Tannery Blog: Machines, Quality, Regulation | Kymera Group</title>
 <meta name="description" content="News, technical insights and industry knowledge for tanneries — market trends, regulation, quality and innovation from the Kymera Group team.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Kymera Group">
 <link rel="canonical" href="https://www.kymeragroup.it/blog">
-<meta property="og:title" content="Blog | Kymera Group">
+<meta property="og:title" content="Tannery Blog: Machines, Quality, Regulation | Kymera Group">
 <meta property="og:description" content="News, technical insights and industry knowledge for tanneries — market trends, regulation, quality and innovation from the Kymera Group team.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.kymeragroup.it/blog">
@@ -16,22 +18,20 @@
 <meta property="og:locale" content="en_GB">
 <meta property="og:image" content="https://www.kymeragroup.it/blog-lwg-infographic.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Blog | Kymera Group">
+<meta name="twitter:title" content="Tannery Blog: Machines, Quality, Regulation | Kymera Group">
 <meta name="twitter:description" content="News, technical insights and industry knowledge for tanneries — market trends, regulation, quality and innovation from the Kymera Group team.">
 <meta name="twitter:image" content="https://www.kymeragroup.it/blog-lwg-infographic.png">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Blog","name":"Kymera Group Blog","url":"https://www.kymeragroup.it/blog","description":"News, technical insights and industry knowledge for tanneries — market trends, regulation, quality and innovation from the Kymera Group team.","publisher":{"@type":"Organization","name":"Kymera Group","logo":{"@type":"ImageObject","url":"https://www.kymeragroup.it/logo-kymera.png"}},"blogPost":[{"@type":"BlogPosting","headline":"Moisture Before Shaving: The Number Most Tanneries Don't Measure","url":"https://www.kymeragroup.it/blog-wet-blue-moisture-before-shaving","datePublished":"2026-11-21"},{"@type":"BlogPosting","headline":"Machine Reconditioning: What a Full Overhaul on a Poletto S 3200 Actually Looks Like","url":"https://www.kymeragroup.it/blog-machine-reconditioning-poletto-s3200","datePublished":"2026-08-10"},{"@type":"BlogPosting","headline":"LWG Certification: What Is It and How Does It Work?","url":"https://www.kymeragroup.it/blog/lwg-certification","datePublished":"2026-06-24"},{"@type":"BlogPosting","headline":"US Tariffs Have Repriced the Hide Market","url":"https://www.kymeragroup.it/blog-us-tariffs-hide-market","datePublished":"2026-05-25"},{"@type":"BlogPosting","headline":"Italian Leather Machinery Isn't Dying — It's Been Filtered","url":"https://www.kymeragroup.it/blog-italian-leather-machinery","datePublished":"2026-05-19"},{"@type":"BlogPosting","headline":"The EUDR Exit: Why Smart Tanneries Aren't Relaxing Just Yet","url":"https://www.kymeragroup.it/blog-eudr-exit-tanneries","datePublished":"2026-05-08"},{"@type":"BlogPosting","headline":"Color Control in Manufacturing: Why the Wrong Light Is Costing You Clients","url":"https://www.kymeragroup.it/blog-color-control-lighting","datePublished":"2026-02-18"}]}
-</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Blog","name":"Kymera Group Blog","url":"https://www.kymeragroup.it/blog","description":"News, technical insights and industry knowledge for tanneries — market trends, regulation, quality and innovation from the Kymera Group team.","publisher":{"@type":"Organization","name":"Kymera Group","logo":{"@type":"ImageObject","url":"https://www.kymeragroup.it/logo-kymera.png"}},"blogPost":[{"@type":"BlogPosting","headline":"Moisture Before Shaving: The Number Most Tanneries Don't Measure","url":"https://www.kymeragroup.it/blog-wet-blue-moisture-before-shaving","datePublished":"2026-11-21"},{"@type":"BlogPosting","headline":"Machine Reconditioning: What a Full Overhaul on a Poletto S 3200 Actually Looks Like","url":"https://www.kymeragroup.it/blog-machine-reconditioning-poletto-s3200","datePublished":"2026-08-10"},{"@type":"BlogPosting","headline":"LWG Certification: What Is It and How Does It Work?","url":"https://www.kymeragroup.it/blog/lwg-certification","datePublished":"2026-06-24"},{"@type":"BlogPosting","headline":"US Tariffs Have Repriced the Hide Market","url":"https://www.kymeragroup.it/blog-us-tariffs-hide-market","datePublished":"2026-05-25"},{"@type":"BlogPosting","headline":"Italian Leather Machinery Isn't Dying — It's Been Filtered","url":"https://www.kymeragroup.it/blog-italian-leather-machinery","datePublished":"2026-05-19"},{"@type":"BlogPosting","headline":"The EUDR Exit: Why Smart Tanneries Aren't Relaxing Just Yet","url":"https://www.kymeragroup.it/blog-eudr-exit-tanneries","datePublished":"2026-05-08"},{"@type":"BlogPosting","headline":"Color Control in Manufacturing: Why the Wrong Light Is Costing You Clients","url":"https://www.kymeragroup.it/blog-color-control-lighting","datePublished":"2026-02-18"}]}</script>
 <link rel="stylesheet" href="/kymera.css">
 <style>
   .blog-hero { padding-top: 108px; background: var(--black); padding: 72px 0 0; }
   .blog-hero-inner { padding: 80px 80px 60px; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: end; border-bottom: 1px solid rgba(255,255,255,0.06); }
-  .blog-hero h1 { font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: clamp(60px,6vw,96px); line-height: 0.92; color: white; text-transform: none; }
+  .blog-hero h1 { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 900; font-size: clamp(60px,6vw,96px); line-height: 0.92; color: white; text-transform: none; }
   .blog-hero h1 em { color: var(--orange); font-style: normal; }
   .blog-hero-right { padding-bottom: 8px; }
   .blog-hero-right p { font-size: 17px; font-weight: 300; line-height: 1.7; color:rgba(255,255,255,0.66); max-width: 440px; }
   .blog-hero-meta { display: flex; gap: 32px; margin-top: 32px; }
-  .blog-meta-num { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 36px; color: var(--orange); }
+  .blog-meta-num { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 800; font-size: 36px; color: var(--orange); }
   .blog-meta-label { font-size: 15px; color:rgba(255,255,255,0.66); letter-spacing: 0; text-transform: none; margin-top: 4px; }
 
   /* FEATURED POST */
@@ -43,19 +43,19 @@
   .fp-img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s, filter 0.4s; min-height: 400px; }
   .fp-body { padding: 56px 52px; display: flex; flex-direction: column; justify-content: center; }
   .fp-tag { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 20px; }
-  .fp-tag-badge { background: var(--orange); color: white; font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 0; text-transform: none; padding: 5px 12px; }
+  .fp-tag-badge { background: var(--orange); color: white; font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 0; text-transform: none; padding: 5px 12px; }
   .fp-tag-date { font-size: 15px; color:rgba(255,255,255,0.66); letter-spacing: 0; }
-  .fp-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 36px; text-transform: none; color: white; line-height: 1.05; letter-spacing: -0.01em; margin-bottom: 16px; }
+  .fp-title { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 800; font-size: 36px; text-transform: none; color: white; line-height: 1.05; letter-spacing: -0.01em; margin-bottom: 16px; }
   .fp-excerpt { font-size: 16px; font-weight: 300; line-height: 1.7; color:rgba(255,255,255,0.66); }
   .fp-author { display: flex; align-items: center; gap: 14px; margin-top: 32px; padding-top: 28px; border-top: 1px solid rgba(255,255,255,0.07); }
-  .fp-avatar { width: 36px; height: 36px; background: var(--orange); display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 16px; color: white; }
+  .fp-avatar { width: 36px; height: 36px; background: var(--orange); display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 700; font-size: 16px; color: white; }
   .fp-author-name { font-size: 16px; font-weight: 500; color: white; }
   .fp-read-time { font-size: 15px; color:rgba(255,255,255,0.66); margin-top: 1px; }
 
   /* CATEGORIES */
   .blog-filters { background: var(--dark); padding: 0 80px; border-bottom: 1px solid rgba(255,255,255,0.06); display: flex; gap: 0; overflow-x: auto; scrollbar-width: none; }
   .blog-filters::-webkit-scrollbar { display: none; }
-  .blog-filter-btn { font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0; text-transform: none; color:rgba(255,255,255,0.66); background: none; border: none; padding: 18px 24px; cursor: pointer; white-space: nowrap; border-bottom: 2px solid transparent; transition: color 0.2s, border-color 0.2s; }
+  .blog-filter-btn { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0; text-transform: none; color:rgba(255,255,255,0.66); background: none; border: none; padding: 18px 24px; cursor: pointer; white-space: nowrap; border-bottom: 2px solid transparent; transition: color 0.2s, border-color 0.2s; }
   .blog-filter-btn:hover { color: rgba(255,255,255,0.7); }
   .blog-filter-btn.active { color: var(--orange); border-bottom-color: var(--orange); }
 
@@ -70,23 +70,23 @@
   .pc-img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s, filter 0.4s; }
   .pc-body { padding: 24px 28px 28px; }
   .pc-meta { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
-  .pc-cat { background: rgba(232,114,26,0.15); color: var(--orange); font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 0; text-transform: none; padding: 4px 10px; }
+  .pc-cat { background: rgba(232,114,26,0.15); color: var(--orange); font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 0; text-transform: none; padding: 4px 10px; }
   .pc-date { font-size: 15px; color:rgba(255,255,255,0.66); }
-  .pc-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 20px; text-transform: none; color: white; line-height: 1.2; letter-spacing: 0.02em; margin-bottom: 10px; }
+  .pc-title { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 700; font-size: 20px; text-transform: none; color: white; line-height: 1.2; letter-spacing: 0.02em; margin-bottom: 10px; }
   .pc-excerpt { font-size: 16px; font-weight: 300; line-height: 1.6; color:rgba(255,255,255,0.66); }
-  .pc-read { font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0; text-transform: none; color: var(--orange); margin-top: 16px; opacity: 0; transform: translateY(6px); transition: opacity 0.3s, transform 0.3s; display: flex; align-items: center; gap: 6px; }
+  .pc-read { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0; text-transform: none; color: var(--orange); margin-top: 16px; opacity: 0; transform: translateY(6px); transition: opacity 0.3s, transform 0.3s; display: flex; align-items: center; gap: 6px; }
   .pc-read::after { content: '→'; }
   a.pc-title, a.fp-title { text-decoration: none; color: var(--orange); display: block; }
   a.pc-title:hover, a.fp-title:hover { color: var(--orange); }
 
   /* NEWSLETTER */
   .newsletter { background: var(--orange); padding: 80px; display: flex; align-items: center; justify-content: space-between; gap: 40px; flex-wrap: wrap; }
-  .newsletter h3 { font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: 42px; text-transform: none; color: white; line-height: 1; }
+  .newsletter h3 { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 900; font-size: 42px; text-transform: none; color: white; line-height: 1; }
   .newsletter p { color: rgba(255,255,255,0.75); font-size: 16px; font-weight: 300; margin-top: 8px; }
   .newsletter-form { display: flex; gap: 0; min-width: 400px; }
-  .newsletter-input { flex: 1; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); color: white; padding: 16px 20px; font-family: 'Barlow',sans-serif; font-size: 16px; outline: none; }
+  .newsletter-input { flex: 1; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); color: white; padding: 16px 20px; font-family: 'Barlow','Barlow Fallback',sans-serif; font-size: 16px; outline: none; }
   .newsletter-input::placeholder { color:rgba(255,255,255,0.66); }
-  .newsletter-btn { background: var(--black); color: white; border: none; cursor: pointer; padding: 16px 28px; font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; white-space: nowrap; transition: background 0.2s; }
+  .newsletter-btn { background: var(--black); color: white; border: none; cursor: pointer; padding: 16px 28px; font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; white-space: nowrap; transition: background 0.2s; }
   .newsletter-btn:hover { background: #222; }
 
   /* BLOG IMAGES using canvas-style divs */
@@ -97,7 +97,7 @@
   .blog-img-5 { background: linear-gradient(135deg, #110d00 0%, #1f1800 50%, #0d0d0d 100%); }
   .blog-img-6 { background: linear-gradient(135deg, #050d14 0%, #081522 50%, #0d0d0d 100%); }
   .blog-img-feat { background: linear-gradient(135deg, #1a1005 0%, #3a2010 50%, #0d0d0d 100%); min-height: 400px; }
-  .img-overlay-text { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: 15px; letter-spacing: 0; text-transform: none; color: rgba(232,114,26,0.2); text-align: center; padding: 20px; background: repeating-linear-gradient(-45deg,rgba(255,255,255,0.01) 0,rgba(255,255,255,0.01) 1px,transparent 1px,transparent 20px); }
+  .img-overlay-text { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 900; font-size: 15px; letter-spacing: 0; text-transform: none; color: rgba(232,114,26,0.2); text-align: center; padding: 20px; background: repeating-linear-gradient(-45deg,rgba(255,255,255,0.01) 0,rgba(255,255,255,0.01) 1px,transparent 1px,transparent 20px); }
   .newsletter-form{flex-wrap:wrap}.newsletter-input{font-size:16px!important}.nl-consent{flex-basis:100%;margin-top:12px;font-size:16px;color:#111;line-height:1.5}.nl-consent a{color:#111}.newsletter .form-success{flex-basis:100%;background:#111;color:#fff;text-transform:none;letter-spacing:0;font-size:16px}
 </style>
 <link rel="stylesheet" href="/kymera-base.css">
@@ -110,7 +110,7 @@
 <a href="/" class="nav-logo"><img src="/logo-kymera.webp" width="250" height="230" alt="Kymera Group home" style="width:auto;display:block;filter:brightness(0) invert(1)"></a>
 <button class="nav-burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
 <ul class="nav-links">
-<li><a href="/machinery" aria-haspopup=true>Machines</a><div class="nav-dropdown"><a href="/machinery">All machinery</a><a href="/machines-available">Machines in stock</a><a href="/reconditioning">Reconditioning and service</a><a href="/sell">Sell your machine</a><a href="/labequipment">Lab machines</a><a href="/lab-drums">Lab drums</a><a href="/the-balloon">The Balloon</a><a href="/filters">Wastewater filters</a></div></li>
+<li><a href="/machinery" aria-haspopup=true>Machines</a><div class="nav-dropdown"><a href="/machinery">All machinery</a><a href="/machines-available">Machines in stock</a><a href="/reconditioning">Reconditioning and service</a><a href="/guide-used-tannery-machines">How to check a used machine</a><a href="/sell">Sell your machine</a><a href="/labequipment">Lab machines</a><a href="/lab-drums">Lab drums</a><a href="/the-balloon">The Balloon</a><a href="/filters">Wastewater filters</a></div></li>
 <li><a href="/consumables" aria-haspopup=true>Parts and consumables</a><div class="nav-dropdown"><a href="/consumables">All parts, by machine</a><a href="/band-knives-leather-splitting">Band knives</a><a href="/felts">Felts</a><a href="/tannery-toggle-clips">Toggle clips</a><a href="/buffing-paper-itas-abrasivi">Buffing paper</a><a href="/leather-decoration">Transfer films and foils</a></div></li>
 <li><a href="/innovative" aria-haspopup=true>Tools and gauges</a><div class="nav-dropdown"><a href="/innovative">All tools</a><a href="/pneumatic-hand-shears">Pneumatic hand shears</a><a href="/calati-thickness-gauges">Calati thickness gauges</a><a href="/softness-tester-st300">Softness tester ST300</a><a href="/moisture-meter">Moisture meter</a><a href="/measuring">Measuring equipment</a></div></li>
 <li><a href="/about">About</a></li>
@@ -243,7 +243,7 @@
 <!-- NEWSLETTER -->
 <div class="newsletter">
   <div class="reveal">
-    <h3>Stay in the Loop</h3>
+    <h3 aria-level="2">Stay in the Loop</h3>
     <p>Subscribe to our newsletter for industry news, product updates and expert tips.</p>
   </div>
   <form class="newsletter-form" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="kymeraSubmit(event)">
@@ -276,9 +276,9 @@ function filterPosts(cat, btn) {
 <div class="footer-brand"><a href="/"><img src="/logo-kymera-footer.webp" width="250" height="230" alt="Kymera Group" loading="lazy" style="height:92px;width:auto;display:block;margin-bottom:16px"></a>
 <p>Tannery machines, spare parts and consumables, shipped from Zanè, Vicenza, to 70+ countries. Member of <a href="https://www.assomac.it" target="_blank" rel="noopener">Assomac</a>.</p>
 <address class="footer-contact"><a href="tel:+3904451922315">+39 0445 192 2315</a><a href="https://wa.me/393205731618" target="_blank" rel="noopener">WhatsApp +39 320 573 1618</a><a href="mailto:info@kymeragroup.it">info@kymeragroup.it</a></address></div>
-<div class="footer-col"><h4>Machines</h4><ul><li><a href="/machines-available">Machines in stock</a></li><li><a href="/reconditioning">Reconditioning and service</a></li><li><a href="/sell">Sell your machine</a></li><li><a href="/labequipment">Lab machines</a></li><li><a href="/lab-drums">Lab drums</a></li><li><a href="/the-balloon">The Balloon</a></li><li><a href="/filters">Wastewater filters</a></li></ul></div>
-<div class="footer-col"><h4>Parts and tools</h4><ul><li><a href="/consumables">All parts, by machine</a></li><li><a href="/band-knives-leather-splitting">Band knives</a></li><li><a href="/felts">Felts</a></li><li><a href="/tannery-toggle-clips">Toggle clips</a></li><li><a href="/buffing-paper-itas-abrasivi">Buffing paper</a></li><li><a href="/leather-decoration">Transfer films and foils</a></li><li><a href="/pneumatic-hand-shears">Pneumatic hand shears</a></li><li><a href="/calati-thickness-gauges">Calati thickness gauges</a></li><li><a href="/softness-tester-st300">Softness tester ST300</a></li><li><a href="/moisture-meter">Moisture meter</a></li><li><a href="/measuring">Measuring equipment</a></li></ul></div>
-<div class="footer-col"><h4>Company</h4><ul><li><a href="/about">About Kymera</a></li><li><a href="/reconditioning">Reconditioning and service</a></li><li><a href="/blog">Blog</a></li><li><a href="/contact">Contact</a></li></ul></div>
+<div class="footer-col"><p class="fh">Machines</p><ul><li><a href="/machines-available">Machines in stock</a></li><li><a href="/reconditioning">Reconditioning and service</a></li><li><a href="/guide-used-tannery-machines">How to check a used machine</a></li><li><a href="/sell">Sell your machine</a></li><li><a href="/labequipment">Lab machines</a></li><li><a href="/lab-drums">Lab drums</a></li><li><a href="/the-balloon">The Balloon</a></li><li><a href="/filters">Wastewater filters</a></li></ul></div>
+<div class="footer-col"><p class="fh">Parts and tools</p><ul><li><a href="/consumables">All parts, by machine</a></li><li><a href="/band-knives-leather-splitting">Band knives</a></li><li><a href="/felts">Felts</a></li><li><a href="/tannery-toggle-clips">Toggle clips</a></li><li><a href="/buffing-paper-itas-abrasivi">Buffing paper</a></li><li><a href="/leather-decoration">Transfer films and foils</a></li><li><a href="/pneumatic-hand-shears">Pneumatic hand shears</a></li><li><a href="/calati-thickness-gauges">Calati thickness gauges</a></li><li><a href="/softness-tester-st300">Softness tester ST300</a></li><li><a href="/moisture-meter">Moisture meter</a></li><li><a href="/measuring">Measuring equipment</a></li></ul></div>
+<div class="footer-col"><p class="fh">Company</p><ul><li><a href="/about">About Kymera</a></li><li><a href="/reconditioning">Reconditioning and service</a></li><li><a href="/blog">Blog</a></li><li><a href="/contact">Contact</a></li></ul></div>
 </div>
 <div class="footer-bottom"><p>© 2026 Kymera Srl, P.IVA 03973550241. Via G. Leopardi 51/52, 36010 Zanè (VI), Italy</p>
 <div class="footer-legal"><a href="https://www.iubenda.com/privacy-policy/88731423" target="_blank" rel="noopener">Privacy Policy</a><a href="https://www.iubenda.com/privacy-policy/88731423/cookie-policy" target="_blank" rel="noopener">Cookie Policy</a></div>

@@ -13,6 +13,7 @@ Key facts:
 - [Machines in stock](https://www.kymeragroup.it/machines-available): used and reconditioned tannery machines available now
 - [Sell your machine](https://www.kymeragroup.it/sell): how Kymera values and buys used machines
 - [Reconditioning and on-site service](https://www.kymeragroup.it/reconditioning): what an overhaul covers, warranty, reblading
+- [How to check a used tannery machine](https://www.kymeragroup.it/guide-used-tannery-machines): buyer checks for 13 machine types
 - [About Kymera](https://www.kymeragroup.it/about)
 - [Machinery overview](https://www.kymeragroup.it/machinery)
 - [Lab equipment](https://www.kymeragroup.it/labequipment) · [Lab drums](https://www.kymeragroup.it/lab-drums) · [The Balloon](https://www.kymeragroup.it/the-balloon) · [GreenDisc filters](https://www.kymeragroup.it/filters)
@@ -58,3 +59,6 @@ Key facts:
 - [Color control and lighting](https://www.kymeragroup.it/blog-color-control-lighting)
 - [The EUDR exit](https://www.kymeragroup.it/blog-eudr-exit-tanneries)
 - [Italian leather machinery is filtered, not dying](https://www.kymeragroup.it/blog-italian-leather-machinery)
+
+## Full text
+- [llms-full.txt](https://www.kymeragroup.it/llms-full.txt): the text of every page in one file

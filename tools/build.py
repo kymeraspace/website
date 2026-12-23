@@ -22,7 +22,7 @@ GROUPS = [('splitting', 'Splitting'), ('shaving', 'Shaving'), ('buffing', 'Buffi
 
 MENU = [
     ('Machines', '/machinery', [('All machinery', '/machinery'), ('Machines in stock', '/machines-available'), ('Reconditioning and service', '/reconditioning'),
-        ('Sell your machine', '/sell'), ('Lab machines', '/labequipment'), ('Lab drums', '/lab-drums'), ('The Balloon', '/the-balloon'), ('Wastewater filters', '/filters')]),
+        ('How to check a used machine', '/guide-used-tannery-machines'), ('Sell your machine', '/sell'), ('Lab machines', '/labequipment'), ('Lab drums', '/lab-drums'), ('The Balloon', '/the-balloon'), ('Wastewater filters', '/filters')]),
     ('Parts and consumables', '/consumables', [('All parts, by machine', '/consumables'), ('Band knives', '/band-knives-leather-splitting'), ('Felts', '/felts'),
         ('Toggle clips', '/tannery-toggle-clips'), ('Buffing paper', '/buffing-paper-itas-abrasivi'), ('Transfer films and foils', '/leather-decoration')]),
     ('Tools and gauges', '/innovative', [('All tools', '/innovative'), ('Pneumatic hand shears', '/pneumatic-hand-shears'), ('Calati thickness gauges', '/calati-thickness-gauges'),
@@ -44,7 +44,7 @@ def nav():
             '</ul>\n<a href="/contact" class="nav-cta">Contact us</a>\n</nav>\n<span id="content"></span>\n')
 
 def footer():
-    col = lambda t, ls: f'<div class="footer-col"><h4>{t}</h4><ul>' + ''.join(f'<li><a href="{u}">{n}</a></li>' for n, u in ls) + '</ul></div>\n'
+    col = lambda t, ls: f'<div class="footer-col"><p class="fh">{t}</p><ul>' + ''.join(f'<li><a href="{u}">{n}</a></li>' for n, u in ls) + '</ul></div>\n'
     year = datetime.date.today().year
     return ('\n<footer>\n<div class="footer-top">\n<div class="footer-brand"><a href="/"><img src="/logo-kymera-footer.webp" width="250" height="230" alt="Kymera Group" loading="lazy" style="height:92px;width:auto;display:block;margin-bottom:16px"></a>\n'
             '<p>Tannery machines, spare parts and consumables, shipped from Zanè, Vicenza, to 70+ countries. Member of <a href="https://www.assomac.it" target="_blank" rel="noopener">Assomac</a>.</p>\n'
@@ -85,6 +85,61 @@ def card(m, lazy=True):
             f'<img src="/media/machines/{m["slug"]}-1-s.webp" width="640" height="480" alt="{e(m["name"])}"{" loading=lazy" if lazy else ""} decoding="async">'
             f'<span class="mcard-b"><strong>{e(title)}</strong><span>{meta}</span><span class="cond{" recon" if m["recon"] else ""}">{cond}</span></span></a>')
 
+CHECKS = json.load(open('tools/checks.json', encoding='utf8'))
+KEYS = [('splitting', 'splitting'), ('shaving', 'shaving'), ('buffing', 'buffing'), ('spreading', 'spreader'), ('coating', 'roller coater'), ('spraying', 'spray'), ('tunnel', 'tunnel'),
+        ('toggling', 'toggling'), ('press', 'press'), ('polishing', 'polishing'), ('measuring', 'measuring'), ('staking', 'staking')]
+
+def kind(t):
+    t = t.lower()
+    if 'cutting' in t: return 'cutting'
+    return next((k for k, w in KEYS if w in t), None)
+
+def points(rows, tag):
+    return '<div class="chk">' + ''.join(f'<div><{tag}>{e(a)}</{tag}><p>{e(b)}</p></div>' for a, b in rows) + '</div>'
+
+def machine_checks(m):
+    k = kind(m['type'])
+    if not k: return ''
+    c = CHECKS['types'][k]
+    return (f'\n<section class="chk-sec"><h2>What to check on a used {c["what"]}</h2><p>Ask us for photos or a video of any of these points on this machine.</p>{points(c["checks"], "h3")}'
+            f'<p><a href="/guide-used-tannery-machines#{k}">Read the full buying guide</a></p></section>\n')
+
+def guide(ms):
+    out = ''
+    for k, c in CHECKS['types'].items():
+        n = [m for m in ms if kind(m['type']) == k]
+        links = ', '.join(f'<a class="t" href="{m["url"]}">{e((m["brand"] + " " + m["model"]).strip() or m["name"])}</a>' for m in n)
+        out += (f'\n<section class="g-type" id="{k}"><h2>{c["title"]}</h2>{points(c["checks"], "h3")}<p class="note">Wear parts: <a class="t" href="{c["parts"][0]}">{c["parts"][1]}</a>.'
+                + (f' In stock now: {links}.' if n else '') + '</p></section>')
+    return out + '\n'
+
+def outline(s):
+    """Give headings that skip a level the right level for screen readers and AI agents, without touching their look."""
+    i = s.find('<!--/nav-->')
+    if i < 0: return s
+    prev = [0]
+    def fix(m):
+        lv, at = int(m[1]), re.sub(r' aria-level="\d"', '', m[2])
+        use = min(lv, prev[0] + 1); prev[0] = use
+        return f'<h{lv}{at}' + (f' aria-level="{use}"' if use != lv else '') + '>'
+    parts = re.split(r'(<script.*?</script>)', s[i:], flags=re.S)
+    return s[:i] + ''.join(p if p.startswith('<script') else re.sub(r'<h([1-6])((?:\s[^>]*)?)>', fix, p) for p in parts)
+
+def as_text(f):
+    """Plain text of a page, for llms-full.txt."""
+    s = open(f, encoding='utf8').read()
+    b = s[s.find('<!--/nav-->'):s.find('<!--footer-->')]
+    b = re.sub(r'<(script|style|form|svg|noscript|button)\b.*?</\1>', '', b, flags=re.S)
+    b = re.sub(r'<h1[^>]*>(.*?)</h1>', '', b, flags=re.S)
+    b = re.sub(r'<h2[^>]*>(.*?)</h2>', r'\n\n### \1\n', b, flags=re.S)
+    b = re.sub(r'<h[3-6][^>]*>(.*?)</h[3-6]>', r'\n\n#### \1\n', b, flags=re.S)
+    b = re.sub(r'</t[hd]>\s*<td[^>]*>', ': ', b)
+    b = re.sub(r'</(a|strong|span|b)>', r'</\1> ', b)
+    b = re.sub(r'<li[^>]*>', '\n- ', b)
+    b = re.sub(r'</(p|tr|ul|ol|div|section|table)>', '\n', b)
+    b = html.unescape(re.sub(r'<br\s*/?>', ' ', b)); b = re.sub(r'<!--.*?-->|<[^>]+>', '', b, flags=re.S)
+    b = re.sub(r' +([,.;:!?])', r'\1', b); return re.sub(r'\n{3,}', '\n\n', '\n'.join(re.sub(r'[ \t]+', ' ', l).strip() for l in b.split('\n'))).strip()
+
 def put(s, name, body):
     return re.sub(rf'(<!--{re.escape(name)}-->).*?(<!--/{re.escape(name)}-->)', lambda m: m[1] + body + m[2], s, flags=re.S)
 
@@ -105,16 +160,28 @@ def main():
     for w in ('toggling', 'roller coater', 'spray', 'polishing', 'measuring'):
         n = sum(w in m['type'].lower() for m in ms)
         blocks['find:' + w] = f'<a class="inst" href="/machines-available?q={quote(w)}">{n} in stock</a>' if n else ''
+    blocks['guide-types'] = guide(ms)
+    blocks['guide-general'] = points(CHECKS['general'], 'h3')
+    byfile = {m['url'][1:] + '.html': m for m in ms}
     for f in glob.glob('*.html'):
         s = old = open(f, encoding='utf8').read()
         for k, v in blocks.items():
             if f'<!--{k}-->' in s: s = put(s, k, v)
+        if f in byfile: s = put(s, 'check', machine_checks(byfile[f]))
+        s = outline(s)
         if s != old: open(f, 'w', encoding='utf8').write(s)
 
     s = open('llms.txt', encoding='utf8').read()
     lines = '\n'.join(f"- [{m['name']}]({SITE}{m['url']}): {m['type']}{', ' + m['width'] if m['width'] else ''}, {'reconditioned, 6-month warranty' if m['recon'] else 'used'}" for m in ms)
     s = re.sub(r'(## Machines currently in stock\n)(?:- .*\n?)*', lambda m: m[1] + lines + '\n', s)
     open('llms.txt', 'w', encoding='utf8').write(s)
+
+    full = ['# Kymera Group: full text of kymeragroup.it', '', 'Generated from the public pages. Short version: ' + SITE + '/llms.txt', '']
+    for f in sorted(glob.glob('*.html'), key=lambda f: (f != 'index.html', f)):
+        if f == '404.html': continue
+        s = open(f, encoding='utf8').read()
+        full += ['', '## ' + html.unescape(re.search(r'<title>(.*?)</title>', s, re.S)[1]), 'URL: ' + SITE + '/' + RENAME.get(f[:-5], f[:-5]), '', as_text(f)]
+    open('llms-full.txt', 'w', encoding='utf8').write('\n'.join(full) + '\n')
 
     x = open('sitemap.xml', encoding='utf8').read()
     want = {RENAME.get(f[:-5], f[:-5]) for f in glob.glob('*.html') if f != '404.html'}

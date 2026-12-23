@@ -41,10 +41,10 @@
 
   ready(function () {
     var css = '.kc-bar{position:fixed;left:20px;bottom:20px;z-index:10050;max-width:460px;background:#141414;color:#eee;font-family:Barlow,system-ui,sans-serif;font-size:14px;line-height:1.5;padding:22px 22px 18px;border-top:3px solid #E8721A;box-shadow:0 12px 40px rgba(0,0,0,.35);display:none}'
-      + '.kc-bar.open{display:block}.kc-t{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:19px;letter-spacing:.04em;text-transform:uppercase;color:#fff;margin:0 0 6px}'
+      + '.kc-bar.open{display:block}.kc-t{font-family:"Barlow Condensed","Barlow Condensed Fallback",sans-serif;font-weight:700;font-size:19px;letter-spacing:.04em;text-transform:uppercase;color:#fff;margin:0 0 6px}'
       + '.kc-bar p{margin:0 0 16px;color:#ccc}.kc-bar a{color:#E8721A;text-decoration:underline}.kc-bar a:hover{color:#fff}'
-      + '.kc-btns{display:flex;gap:10px}.kc-btns button{flex:1;min-height:44px;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;border:1px solid #E8721A;padding:10px 14px}'
-      + '.kc-acc{background:#E8721A;color:#fff}.kc-acc:hover{background:#cf6213}.kc-rej{background:transparent;color:#fff}.kc-rej:hover{background:#222}'
+      + '.kc-btns{display:flex;gap:10px}.kc-btns button{flex:1;min-height:44px;font-family:"Barlow Condensed","Barlow Condensed Fallback",sans-serif;font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;border:1px solid #E8721A;padding:10px 14px}'
+      + '.kc-acc{background:#E8721A;color:#111}.kc-acc:hover{background:#F08030}.kc-rej{background:transparent;color:#fff}.kc-rej:hover{background:#222}'
       + '.kc-x{position:absolute;top:8px;right:10px;background:none;border:0;color:#999;font-size:18px;cursor:pointer;width:32px;height:32px}.kc-x:hover{color:#fff}'
       + '.kc-legal{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;padding:18px 20px 90px;background:#141414;color:#999;font-family:Barlow,system-ui,sans-serif;font-size:13px}.kc-legal a{color:#ccc;text-decoration:none}.kc-legal a:hover{color:#E8721A}'
       + '@media(max-width:600px){.kc-bar{left:10px;right:10px;bottom:10px;max-width:none}}';

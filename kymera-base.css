@@ -5,6 +5,10 @@
 @font-face{font-family:'Barlow Condensed';font-weight:400 600;font-display:swap;src:url(/fonts/barlow-condensed-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:'Barlow Condensed';font-weight:700;font-display:swap;src:url(/fonts/barlow-condensed-latin-700-normal.woff2) format('woff2')}
 @font-face{font-family:'Barlow Condensed';font-weight:800 900;font-display:swap;src:url(/fonts/barlow-condensed-latin-800-normal.woff2) format('woff2')}
+/* Same metrics as the brand fonts, so nothing jumps while they load */
+@font-face{font-family:'Barlow Fallback';font-weight:300 500;src:local('Arial'),local('Liberation Sans');size-adjust:97.0%;ascent-override:103.1%;descent-override:20.6%;line-gap-override:0.0%}
+@font-face{font-family:'Barlow Fallback';font-weight:600 700;src:local('Arial Bold'),local('Liberation Sans Bold');size-adjust:91.5%;ascent-override:109.3%;descent-override:21.9%;line-gap-override:0.0%}
+@font-face{font-family:'Barlow Condensed Fallback';font-weight:400 900;src:local('Arial Bold'),local('Liberation Sans Bold');size-adjust:76.3%;ascent-override:131.1%;descent-override:26.2%;line-gap-override:0.0%}
 :root{--white:#F3F4F4;--steel:#D5D9DB;--ink:#1A1C1D}
 img{max-width:100%}
 :where(img){height:auto}
@@ -19,11 +23,11 @@ h1,h2,h3,h4,h5,h2.section-title,.form-title,.pm-title,.kq-t,.mc-title,.card-titl
 .form-field input:focus-visible,.form-field select:focus-visible,.form-field textarea:focus-visible{outline:2px solid #E8721A;outline-offset:0}
 .form-field input,.form-field select,.form-field textarea,.kq-g input,.kq-g textarea{font-size:16px!important}
 .form-field label,.kq-g label{font-size:14px!important;letter-spacing:0!important;text-transform:none!important}
-.skip{position:absolute;left:-9999px;top:0;z-index:2000;background:#E8721A;color:#111;padding:14px 20px;font:600 16px Barlow,sans-serif}
+.skip{position:absolute;left:-9999px;top:0;z-index:2000;background:#E8721A;color:#111;padding:14px 20px;font:600 16px Barlow,'Barlow Fallback',sans-serif}
 .skip:focus{left:12px;top:12px}
 .reveal{opacity:1;transform:none}
-.map-load{width:100%;min-height:400px;height:100%;background:#0a0a0a;border:0;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:32px;font:400 16px/1.5 Barlow,sans-serif;text-align:center}
-.map-load button{background:#E8721A;color:#111;border:0;padding:14px 26px;font:700 17px 'Barlow Condensed',sans-serif;cursor:pointer}
+.map-load{width:100%;min-height:400px;height:100%;background:#0a0a0a;border:0;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:32px;font:400 16px/1.5 Barlow,'Barlow Fallback',sans-serif;text-align:center}
+.map-load button{background:#E8721A;color:#111;border:0;padding:14px 26px;font:700 17px 'Barlow Condensed','Barlow Condensed Fallback',sans-serif;cursor:pointer}
 .map-load a{color:#fff}
 
 /* Navigation */
@@ -31,10 +35,10 @@ nav{height:84px;padding:0 48px;gap:24px}
 .nav-logo img{height:70px!important}
 .nav-links{gap:0!important;align-items:stretch}
 .nav-links>li{display:flex;align-items:center}
-.nav-links>li>a{font:500 16px/1.2 'Barlow',sans-serif!important;letter-spacing:0!important;text-transform:none!important;color:rgba(255,255,255,.86)!important;padding:32px 16px!important;white-space:nowrap}
+.nav-links>li>a{font:500 16px/1.2 'Barlow','Barlow Fallback',sans-serif!important;letter-spacing:0!important;text-transform:none!important;color:rgba(255,255,255,.86)!important;padding:32px 16px!important;white-space:nowrap}
 .nav-links>li>a:hover,.nav-links>li>a.active{color:#F08030!important}
 .nav-dropdown{min-width:270px;padding:10px 0}
-.nav-dropdown a{font:400 16px/1.35 'Barlow',sans-serif!important;letter-spacing:0!important;text-transform:none!important;color:rgba(255,255,255,.82)!important;padding:10px 22px;white-space:nowrap;text-decoration:none}
+.nav-dropdown a{font:400 16px/1.35 'Barlow','Barlow Fallback',sans-serif!important;letter-spacing:0!important;text-transform:none!important;color:rgba(255,255,255,.82)!important;padding:10px 22px;white-space:nowrap;text-decoration:none}
 .nav-dropdown a:hover,.nav-dropdown a:focus-visible{color:#fff!important;background:rgba(232,114,26,.22)}
 .nav-dropdown a b{font-weight:600;color:#F08030}
 .nav-dropdown{visibility:hidden}
@@ -44,7 +48,7 @@ nav{height:84px;padding:0 48px;gap:24px}
 
 /* Footer */
 footer .footer-top{grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px}
-footer .footer-col h4{color:#fff;font-size:19px}
+footer .footer-col .fh{color:#fff;font:700 19px 'Barlow Condensed','Barlow Condensed Fallback',sans-serif;margin-bottom:20px}
 footer .footer-col ul a,footer .footer-brand p,footer .footer-brand a{font-size:16px;color:rgba(255,255,255,.72)}
 footer .footer-brand p{max-width:34ch;margin-bottom:14px}
 footer .footer-contact{display:flex;flex-direction:column;gap:6px;font-style:normal}
@@ -205,3 +209,12 @@ footer .social-btn{width:44px;height:44px;color:rgba(255,255,255,.8);font-size:1
 .form-field{min-width:0}.form-field input,.form-field select,.form-field textarea{width:100%;min-width:0}
 @media (max-width:1180px){.feat-cards{grid-template-columns:minmax(0,1fr)!important}}
 @media (max-width:960px){.nav-dropdown{padding:0}}
+.chk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 56px;margin:32px 0 26px}
+.chk>div{border-top:2px solid #1A1C1D;padding-top:12px}
+.chk h3{font:700 23px/1.15 'Barlow Condensed','Barlow Condensed Fallback',sans-serif;margin-bottom:6px}
+.chk p{font-size:17px;line-height:1.6;color:#4b5154}
+.chk-sec{background:#E6E9EA;padding:80px!important}
+.chk-sec h2{font-family:'Barlow Condensed','Barlow Condensed Fallback',sans-serif}
+@media(max-width:980px){.chk-sec{padding:64px 32px!important}}
+.chk-sec>p{font-size:18px;margin-top:14px;color:#33383a}.chk-sec>p a{color:#1A1C1D;text-decoration-color:#E8721A;text-decoration-thickness:2px;text-underline-offset:4px}
+@media(max-width:700px){.chk{grid-template-columns:minmax(0,1fr)}.chk-sec{padding:56px 20px!important}}

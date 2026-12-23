@@ -1,0 +1,76 @@
+{
+"general":[
+["Nameplate and papers","Read brand, model, serial number and year yourself, or ask for a sharp photo. Ask for the manual, the electrical diagram and, for a machine going into the EU, the CE documents."],
+["Voltage and frequency","European machines are normally built for 400 V, 50 Hz. In a 60 Hz country a standard motor turns about 20% faster, so ask what has to change before you ship."],
+["The machine running","Ask for a video with the sound on, empty and with a hide in it. Bearings, gears and vibration are heard before they are seen."],
+["Test on both edges and the centre","Most faults on a wide machine show up as a difference across the width. Measure the result left, centre and right."],
+["Wear parts","Ask what is left on blades, felts, belts and rubber rollers. Add the cost of a new set to the price before you compare two machines."],
+["Moving it","Get weight, dimensions and lifting points early. Dismantling, a crane and an open-top container can change which machine is the cheaper one."]
+],
+"types":{
+"splitting":{"title":"Splitting machines","what":"splitting machine","parts":["/spare-parts-splitting-machine","splitting machine parts"],"checks":[
+["Lime, wet blue or dry","Ask which state the machine was set up for. The feed rollers and the settings differ, and a conversion is a job, not an adjustment."],
+["Feed and ring rollers","Look along the whole width for worn or flattened rings and for grooves. They print straight onto the thickness."],
+["Band knife drive and grinding","Check how the knife tracks on its wheels, how far the grinding wheels are worn and whether the grinding unit moves freely."],
+["A real split","Have a piece split and measure it left, centre and right. That one test says more than a repaint."]]},
+"shaving":{"title":"Shaving machines","what":"shaving machine","parts":["/shavingmachine","shaving blades and parts"],"checks":[
+["Blade cylinder","Ask for the remaining blade height and listen to the cylinder at full speed. Vibration means bearings, balance or both."],
+["Grinding carriage","It should travel smoothly from end to end. If it hesitates, the blades are sharpened unevenly and the leather shows it."],
+["Feed and rubber rollers","Look for grooves, hard rubber and any taper across the width."],
+["Thickness after a pass","Shave a test piece and measure both edges and the centre. Check moisture too, or the reading misleads you."]]},
+"buffing":{"title":"Buffing machines","what":"buffing machine","parts":["/buffingmachine","buffing machine parts"],"checks":[
+["Buffing cylinder","Run it at speed without leather. Vibration ends up as chatter marks on the grain."],
+["Paper clamping and oscillation","Check that the paper is held tight and that the cylinder still oscillates. Without it you get lines."],
+["Feed roller","Worn or hardened rubber gives an uneven nap from one side to the other."],
+["Dust extraction","Ask whether the brushes, the hood and the filter are included. They are often left behind."]]},
+"staking":{"title":"Staking machines","what":"staking machine","parts":["/stakingmachine","staking machine parts"],"checks":[
+["Pins and plates","Look for rounded, bent or missing pins and for worn holes. A new set of plates is a real cost."],
+["Heads and shock absorbers","Listen to it empty. A knock usually comes from tired shock absorbers or play in the drive."],
+["Transport belts","Check for glazing, cuts and stretched cords. They mark soft leather."],
+["Depth adjustment","Move it through its full range on every section and see that each one responds."]]},
+"coating":{"title":"Roller coaters","what":"roller coater","parts":["/rollercoater","roller coater parts"],"checks":[
+["Engraved rollers","Ask how many are included, with which engraving, and look at the cells for wear and dried finish."],
+["Doctor blade and holder","It has to sit evenly along the full width. A bent holder shows up as stripes."],
+["Counter roller or conveyor","Check the rubber for hard spots and the belt for joints that print through."],
+["Finish circulation","Look at the pump, the trough and the seals. Old finish tells you how the machine was cleaned."]]},
+"spreading":{"title":"Spreaders","what":"spreader","parts":["/rollercoater","roller coater parts"],"checks":[
+["Spreading cylinder","Check that the blades or spirals open the leather evenly from the centre to both sides."],
+["Speed match","It must follow the speed of the coater it feeds. Ask how the two are synchronised."],
+["Height and width","Compare the outfeed height and working width with your own coater before anything else."],
+["Safety stops","Try the emergency bars and guards on the infeed side."]]},
+"spraying":{"title":"Spray lines","what":"spray line","parts":["/sprayline","spray line parts"],"checks":[
+["Guns and rotor","Count the guns, check their condition and watch the rotor turn without wobble."],
+["Hide reader","If the line has a reader that opens the guns only over the leather, see it working. It decides how much finish you waste."],
+["Conveyor","Look at the wires or cords for build-up, broken strands and tension."],
+["Exhaust and dryer","Ask what heats the dryer and which fans, ducts and water curtain come with the line."]]},
+"tunnel":{"title":"Drying tunnels","what":"drying tunnel","parts":["/consumables","parts by machine"],"checks":[
+["Heat source","Steam, hot water, gas or electric. It has to match what you already have in the tannery."],
+["Heat exchangers and fans","Look for leaks, corrosion and blocked fins, and run every fan."],
+["Conveyor","Check chains, bars or wires over the full length, not only at the ends."],
+["Sections","Ask how the tunnel comes apart and how long each piece is. That sets the transport cost."]]},
+"toggling":{"title":"Toggling machines","what":"toggling machine","parts":["/tannery-toggle-clips","toggle clips"],"checks":[
+["Frames","Check that they are flat, with clean holes and no broken links."],
+["Clips","Ask how many are included and which type. A full set is a separate budget line."],
+["Frame movement","Watch a complete cycle. Every frame should open, travel and close without being helped."],
+["Heating and air","Ask for the heat source and check that air reaches all frames evenly."]]},
+"press":{"title":"Wet blue presses","what":"wet blue press","parts":["/wringer","wringer and press parts"],"checks":[
+["Felts","Look at wear, hardening and joints. Felts are what the machine really works with."],
+["Rollers","Check the surface and the bearings, and look for deflection marks across the width."],
+["Hydraulics","Hold the pressure for a few minutes. If it drops, or if there is oil under the machine, ask why."],
+["Moisture after pressing","Press a hide and take moisture readings left, centre and right."]]},
+"polishing":{"title":"Polishing machines","what":"polishing machine","parts":["/polishingmachine","polishing machine parts"],"checks":[
+["Polishing cylinder","Check the surface for chips, flat spots and uneven wear."],
+["Running at speed","Vibration here becomes a pattern on the leather, so listen and feel before you load it."],
+["Feed roller","Look for hard or grooved rubber."],
+["Pressure across the width","Polish a dark leather. Uneven pressure is easy to see on it."]]},
+"measuring":{"title":"Measuring machines","what":"measuring machine","parts":["/measuringmachine","measuring machine parts"],"checks":[
+["Known area","Pass a template of known area several times, in different positions. The readings should agree."],
+["Sensors","Ask whether every sensor or wheel responds, and at which spacing."],
+["Certification","If you sell by area, ask which verification your country requires and whether this machine can get it."],
+["Printer and data","Check the stamp or label printer, the consumables it uses and how the data comes out."]]},
+"cutting":{"title":"Die-cutting presses","what":"die-cutting press","parts":["/consumables","parts by machine"],"checks":[
+["Beam and table","Check that they are parallel. If they are not, the die cuts on one side only."],
+["Cutting board","Look at its thickness and how deep the marks are."],
+["Two-hand control and guards","Test every safety device. Do not accept one that has been bypassed."],
+["Hydraulics","Look for leaks and check that the stroke stops at the same point each time."]]}
+}}

@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <script src="/kymera-analytics.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preload" href="/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/barlow-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <title>Pneumatic Hand Shears | Innovative Solutions | Kymera Group</title>
 <meta name="description" content="Pneumatic hand shears for fast, low-fatigue trimming of hides and leather. Italian design and precision — an innovative solution from Kymera Group.">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -20,30 +22,28 @@
 <meta name="twitter:title" content="Pneumatic Hand Shears | Innovative Solutions | Kymera Group">
 <meta name="twitter:description" content="Pneumatic hand shears for fast, low-fatigue trimming of hides and leather. Italian design and precision — an innovative solution from Kymera Group.">
 <meta name="twitter:image" content="https://www.kymeragroup.it/img-shears-real.jpg">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.kymeragroup.it/"},{"@type":"ListItem","position":2,"name":"Innovative Solutions","item":"https://www.kymeragroup.it/innovative"},{"@type":"ListItem","position":3,"name":"Pneumatic Hand Shears","item":"https://www.kymeragroup.it/pneumatic-hand-shears"}]}
-</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.kymeragroup.it/"},{"@type":"ListItem","position":2,"name":"Innovative Solutions","item":"https://www.kymeragroup.it/innovative"},{"@type":"ListItem","position":3,"name":"Pneumatic Hand Shears","item":"https://www.kymeragroup.it/pneumatic-hand-shears"}]}</script>
 
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   :root {
     --orange: #E8721A; --orange-light: #F08030;
     --black: #0F0F0F; --dark: #181818; --dark2: #222222;
-    --white: #F8F6F2;
+    --white: #F3F4F4;
   }
   html { scroll-behavior: smooth; }
-  body { font-family: 'Barlow', sans-serif; background: var(--white); color: var(--black); overflow-x: hidden; }
+  body { font-family: 'Barlow','Barlow Fallback',sans-serif; background: var(--white); color: var(--black); overflow-x: hidden; }
 
   /* ── NAV ── */
   nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 0 60px; height: 72px; background: var(--black); border-bottom: 1px solid rgba(255,255,255,0.06); }
   .nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-  .nav-logo-icon { width: 42px; height: 42px; background: var(--orange); clip-path: polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%); display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: 18px; color: white; }
-  .nav-logo-text { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 22px; color: white; letter-spacing: 0.08em; }
+  .nav-logo-icon { width: 42px; height: 42px; background: var(--orange); clip-path: polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%); display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 900; font-size: 18px; color: white; }
+  .nav-logo-text { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 700; font-size: 22px; color: white; letter-spacing: 0.08em; }
   .nav-logo-text span { color: var(--orange); font-size: 15px; letter-spacing: 0; display: block; font-weight: 400; margin-top: -3px; }
   .nav-links { display: flex; gap: 36px; list-style: none; }
-  .nav-links a { font-family: 'Barlow',sans-serif; font-weight: 500; font-size: 16px; letter-spacing: 0; text-transform: none; color: rgba(255,255,255,0.65); text-decoration: none; transition: color 0.2s; }
+  .nav-links a { font-family: 'Barlow','Barlow Fallback',sans-serif; font-weight: 500; font-size: 16px; letter-spacing: 0; text-transform: none; color: rgba(255,255,255,0.65); text-decoration: none; transition: color 0.2s; }
   .nav-links a:hover, .nav-links a.active { color: var(--orange); }
-  .nav-cta { background: var(--orange); color: white; padding: 10px 24px; border: none; cursor: pointer; font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; text-decoration: none; transition: background 0.2s; }
+  .nav-cta { background: var(--orange); color: white; padding: 10px 24px; border: none; cursor: pointer; font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; text-decoration: none; transition: background 0.2s; }
   .nav-cta:hover { background: var(--orange-light); }
 
   /* ── HERO ── */
@@ -61,17 +61,17 @@
   .breadcrumb .current { color: var(--orange); font-size: 15px; letter-spacing: 0; text-transform: none; }
   .hero-tag { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 20px; }
   .hero-tag-line { width: 36px; height: 2px; background: var(--orange); }
-  .hero-tag span { font-family: 'Barlow',sans-serif; font-weight: 500; font-size: 15px; letter-spacing: 0; text-transform: none; color: var(--orange); }
-  .hero h1 { font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: clamp(52px,5.5vw,82px); line-height: 0.95; color: white; text-transform: none; letter-spacing: -0.01em; margin-bottom: 24px; }
+  .hero-tag span { font-family: 'Barlow','Barlow Fallback',sans-serif; font-weight: 500; font-size: 15px; letter-spacing: 0; text-transform: none; color: var(--orange); }
+  .hero h1 { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 900; font-size: clamp(52px,5.5vw,82px); line-height: 0.95; color: white; text-transform: none; letter-spacing: -0.01em; margin-bottom: 24px; }
   .hero h1 em { color: var(--orange); font-style: normal; }
   .hero-sub { font-size: 16px; font-weight: 300; line-height: 1.7; color:rgba(255,255,255,0.66); max-width: 420px; margin-bottom: 40px; }
   .hero-badges { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 40px; }
-  .badge { display: flex; align-items: center; gap: 8px; padding: 10px 18px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0; text-transform: none; color:rgba(255,255,255,0.66); }
+  .badge { display: flex; align-items: center; gap: 8px; padding: 10px 18px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0; text-transform: none; color:rgba(255,255,255,0.66); }
   .badge .dot { width: 6px; height: 6px; background: var(--orange); flex-shrink: 0; }
   .hero-actions { display: flex; gap: 16px; align-items: center; }
-  .btn-primary { background: var(--orange); color: white; text-decoration: none; padding: 16px 36px; font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; display: inline-block; transition: background 0.2s, transform 0.2s; }
+  .btn-primary { background: var(--orange); color: white; text-decoration: none; padding: 16px 36px; font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; display: inline-block; transition: background 0.2s, transform 0.2s; }
   .btn-primary:hover { background: var(--orange-light); transform: translateY(-1px); }
-  .btn-ghost { color:rgba(255,255,255,0.66); text-decoration: none; font-family: 'Barlow',sans-serif; font-weight: 500; font-size: 16px; letter-spacing: 0; text-transform: none; display: flex; align-items: center; gap: 8px; transition: color 0.2s; }
+  .btn-ghost { color:rgba(255,255,255,0.66); text-decoration: none; font-family: 'Barlow','Barlow Fallback',sans-serif; font-weight: 500; font-size: 16px; letter-spacing: 0; text-transform: none; display: flex; align-items: center; gap: 8px; transition: color 0.2s; }
   .btn-ghost::after { content: '→'; }
   .btn-ghost:hover { color: var(--orange); }
   .hero-right { position: relative; overflow: hidden; }
@@ -84,14 +84,14 @@
     display: flex; align-items: center; gap: 16px;
   }
   .hero-distributor-label { font-size: 15px; letter-spacing: 0; text-transform: none; color:rgba(255,255,255,0.66); margin-bottom: 6px; }
-  .hero-distributor-brand { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 22px; color: white; letter-spacing: 0.1em; }
+  .hero-distributor-brand { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 800; font-size: 22px; color: white; letter-spacing: 0.1em; }
   .hero-distributor-sub { font-size: 15px; color:rgba(255,255,255,0.66); margin-top: 2px; }
-  .rasor-badge { width: 50px; height: 50px; background: #c0392b; display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: 16px; color: white; letter-spacing: 0; }
+  .rasor-badge { width: 50px; height: 50px; background: #c0392b; display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 900; font-size: 16px; color: white; letter-spacing: 0; }
 
   /* ── MARQUEE ── */
   .marquee-bar { background: var(--orange); overflow: hidden; height: 44px; display: flex; align-items: center; }
   .marquee-track { display: flex; animation: marquee 22s linear infinite; white-space: nowrap; }
-  .marquee-track span { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; color: white; padding: 0 32px; }
+  .marquee-track span { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; color: white; padding: 0 32px; }
   .marquee-track span.sep { color:rgba(255,255,255,0.66); padding: 0; }
   @keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
 
@@ -102,8 +102,8 @@
   .pillar:hover { background: rgba(232,114,26,0.04); }
   .pillar::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--orange); transform: scaleX(0); transform-origin: left; transition: transform 0.3s; }
   .pillar:hover::before { transform: scaleX(1); }
-  .pillar-num { font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: 72px; color: rgba(232,114,26,0.07); line-height: 1; position: absolute; top: 16px; right: 24px; }
-  .pillar h3 { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 22px; text-transform: none; color: white; letter-spacing: 0.03em; margin-bottom: 12px; }
+  .pillar-num { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 900; font-size: 72px; color: rgba(232,114,26,0.07); line-height: 1; position: absolute; top: 16px; right: 24px; }
+  .pillar h3 { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 700; font-size: 22px; text-transform: none; color: white; letter-spacing: 0.03em; margin-bottom: 12px; }
   .pillar p { font-size: 16px; font-weight: 300; line-height: 1.7; color:rgba(255,255,255,0.66); }
   .pillar-icon { font-size: 24px; margin-bottom: 20px; display: block; }
 
@@ -113,8 +113,8 @@
   .section-label { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
   .section-label-line { width: 28px; height: 2px; background: var(--orange); }
   .section-label span { font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--orange); }
-  h2.section-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: clamp(38px,3.5vw,58px); text-transform: none; line-height: 1; letter-spacing: -0.01em; }
-  .section-link { font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 16px; letter-spacing: 0; text-transform: none; color: var(--orange); text-decoration: none; display: flex; align-items: center; gap: 8px; transition: gap 0.2s; }
+  h2.section-title { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 800; font-size: clamp(38px,3.5vw,58px); text-transform: none; line-height: 1; letter-spacing: -0.01em; }
+  .section-link { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 600; font-size: 16px; letter-spacing: 0; text-transform: none; color: var(--orange); text-decoration: none; display: flex; align-items: center; gap: 8px; transition: gap 0.2s; }
   .section-link:hover { gap: 14px; }
 
   .products-grid { display: grid; grid-template-columns: repeat(5,1fr); gap: 3px; }
@@ -125,8 +125,8 @@
   .pc-img-wrap { width: 100%; aspect-ratio: 1; overflow: hidden; background: #1a1a1a; display: flex; align-items: center; justify-content: center; padding: 24px; }
   .pc-img { width: 100%; height: 100%; object-fit: contain; display: block; transition: transform 0.4s, filter 0.4s; }
   .pc-body { padding: 16px 18px 20px; border-top: 1px solid rgba(255,255,255,0.04); }
-  .pc-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 16px; text-transform: none; color: white; letter-spacing: 0; line-height: 1.3; }
-  .pc-cta { font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0; text-transform: none; color: var(--orange); opacity: 0; transform: translateY(5px); transition: opacity 0.3s, transform 0.3s; margin-top: 8px; display: flex; align-items: center; gap: 5px; }
+  .pc-title { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 700; font-size: 16px; text-transform: none; color: white; letter-spacing: 0; line-height: 1.3; }
+  .pc-cta { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0; text-transform: none; color: var(--orange); opacity: 0; transform: translateY(5px); transition: opacity 0.3s, transform 0.3s; margin-top: 8px; display: flex; align-items: center; gap: 5px; }
   .pc-cta::after { content: '→'; }
 
   /* ── PRODUCT MODAL ── */
@@ -176,7 +176,7 @@
     text-transform: none; color: var(--orange);
   }
   .pm-title {
-    font-family: 'Barlow Condensed',sans-serif; font-weight: 800;
+    font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 800;
     font-size: 36px; line-height: 1.05; color: white;
     text-transform: none; letter-spacing: -0.005em;
     margin-bottom: 14px; word-break: break-word;
@@ -198,7 +198,7 @@
   .pm-btn-primary {
     background: var(--orange); color: white; text-decoration: none;
     padding: 16px 28px; text-align: center;
-    font-family: 'Barlow Condensed',sans-serif; font-weight: 700;
+    font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 700;
     font-size: 16px; letter-spacing: 0; text-transform: none;
     transition: background 0.2s;
     display: flex; align-items: center; justify-content: center; gap: 10px;
@@ -207,7 +207,7 @@
   .pm-btn-ghost {
     border: 1px solid rgba(255,255,255,0.15); color: rgba(255,255,255,0.7);
     padding: 14px 28px; text-align: center; text-decoration: none;
-    font-family: 'Barlow Condensed',sans-serif; font-weight: 600;
+    font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 600;
     font-size: 15px; letter-spacing: 0; text-transform: none;
     transition: border-color 0.2s, color 0.2s;
     display: flex; align-items: center; justify-content: center; gap: 10px;
@@ -233,7 +233,7 @@
   .play-btn { width: 64px; height: 64px; background: var(--orange); display: flex; align-items: center; justify-content: center; transition: transform 0.3s, background 0.3s; }
   .video-card:hover .play-btn { transform: scale(1.12); background: var(--orange-light); }
   .play-btn svg { width: 22px; height: 22px; fill: white; margin-left: 4px; }
-  .video-label { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; color: white; text-align: center; padding: 0 32px; text-wrap: pretty; }
+  .video-label { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; color: white; text-align: center; padding: 0 32px; text-wrap: pretty; }
   .video-sub { font-size: 15px; color:rgba(255,255,255,0.66); letter-spacing: 0; text-transform: none; }
 
   /* ── FORM SECTION ── */
@@ -245,7 +245,7 @@
   .form-feat-dot { width: 8px; height: 8px; background: var(--orange); flex-shrink: 0; }
   .form-feat span { font-size: 16px; font-weight: 500; color: #333; }
   .form-right { }
-  .form-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 32px; text-transform: none; color: var(--black); margin-bottom: 32px; letter-spacing: -0.01em; }
+  .form-title { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 800; font-size: 32px; text-transform: none; color: var(--black); margin-bottom: 32px; letter-spacing: -0.01em; }
   .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   .form-field { display: flex; flex-direction: column; gap: 7px; }
   .form-field.full { grid-column: span 2; }
@@ -253,7 +253,7 @@
   .form-field input, .form-field select, .form-field textarea {
     background: var(--dark); border: 1px solid rgba(255,255,255,0.06);
     color: white; padding: 14px 16px;
-    font-family: 'Barlow',sans-serif; font-size: 16px; font-weight: 300;
+    font-family: 'Barlow','Barlow Fallback',sans-serif; font-size: 16px; font-weight: 300;
     transition: border-color 0.2s;
     -webkit-appearance: none; appearance: none;
     outline: none;
@@ -261,9 +261,9 @@
   .form-field input:focus, .form-field select:focus, .form-field textarea:focus { border-color: rgba(232,114,26,0.5); }
   .form-field textarea { resize: vertical; min-height: 100px; }
   .form-field select option { background: var(--dark); }
-  .form-submit { margin-top: 24px; width: 100%; background: var(--orange); color: white; border: none; cursor: pointer; padding: 18px 36px; font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; transition: background 0.2s, transform 0.2s; }
+  .form-submit { margin-top: 24px; width: 100%; background: var(--orange); color: white; border: none; cursor: pointer; padding: 18px 36px; font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; transition: background 0.2s, transform 0.2s; }
   .form-submit:hover { background: var(--orange-light); transform: translateY(-1px); }
-  .form-success { display: none; padding: 20px; background: rgba(232,114,26,0.1); border: 1px solid rgba(232,114,26,0.3); color: var(--orange); font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 16px; letter-spacing: 0; text-transform: none; margin-top: 16px; }
+  .form-success { display: none; padding: 20px; background: rgba(232,114,26,0.1); border: 1px solid rgba(232,114,26,0.3); color: var(--orange); font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 600; font-size: 16px; letter-spacing: 0; text-transform: none; margin-top: 16px; }
 
   /* ── CONTACT STRIP ── */
   .contact-strip { background: var(--dark); padding: 60px 80px; display: grid; grid-template-columns: repeat(3,1fr); gap: 0; border-top: 1px solid rgba(255,255,255,0.04); }
@@ -271,17 +271,17 @@
   .contact-item:last-child { border-right: none; }
   .contact-icon { width: 44px; height: 44px; background: rgba(232,114,26,0.1); border: 1px solid rgba(232,114,26,0.3); display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
   .contact-label { font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color:rgba(255,255,255,0.66); margin-bottom: 5px; }
-  .contact-value { font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 18px; color: white; text-decoration: none; letter-spacing: 0.02em; }
+  .contact-value { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 600; font-size: 18px; color: white; text-decoration: none; letter-spacing: 0.02em; }
   .contact-value:hover { color: var(--orange); }
 
   /* ── FOOTER ── */
   footer { background: var(--black); padding: 72px 80px 40px; border-top: 1px solid rgba(255,255,255,0.04); }
   .footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 60px; margin-bottom: 60px; }
-  .footer-brand h3 { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 28px; color: white; text-transform: none; letter-spacing: 0.05em; margin-bottom: 4px; }
+  .footer-brand h3 { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 800; font-size: 28px; color: white; text-transform: none; letter-spacing: 0.05em; margin-bottom: 4px; }
   .footer-brand h3 span { color: var(--orange); }
   .footer-brand .tagline { font-size: 15px; letter-spacing: 0; text-transform: none; color:rgba(255,255,255,0.66); margin-bottom: 20px; }
   .footer-brand p { font-size: 16px; font-weight: 300; line-height: 1.7; color:rgba(255,255,255,0.66); max-width: 280px; }
-  .footer-col h4 { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; color:rgba(255,255,255,0.66); margin-bottom: 20px; }
+  .footer-col h4 { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; color:rgba(255,255,255,0.66); margin-bottom: 20px; }
   .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
   .footer-col ul a { font-size: 16px; color:rgba(255,255,255,0.66); text-decoration: none; transition: color 0.2s; }
   .footer-col ul a:hover { color: var(--orange); }
@@ -310,7 +310,7 @@
 <a href="/" class="nav-logo"><img src="/logo-kymera.webp" width="250" height="230" alt="Kymera Group home" style="width:auto;display:block;filter:brightness(0) invert(1)"></a>
 <button class="nav-burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
 <ul class="nav-links">
-<li><a href="/machinery" aria-haspopup=true>Machines</a><div class="nav-dropdown"><a href="/machinery">All machinery</a><a href="/machines-available">Machines in stock</a><a href="/reconditioning">Reconditioning and service</a><a href="/sell">Sell your machine</a><a href="/labequipment">Lab machines</a><a href="/lab-drums">Lab drums</a><a href="/the-balloon">The Balloon</a><a href="/filters">Wastewater filters</a></div></li>
+<li><a href="/machinery" aria-haspopup=true>Machines</a><div class="nav-dropdown"><a href="/machinery">All machinery</a><a href="/machines-available">Machines in stock</a><a href="/reconditioning">Reconditioning and service</a><a href="/guide-used-tannery-machines">How to check a used machine</a><a href="/sell">Sell your machine</a><a href="/labequipment">Lab machines</a><a href="/lab-drums">Lab drums</a><a href="/the-balloon">The Balloon</a><a href="/filters">Wastewater filters</a></div></li>
 <li><a href="/consumables" aria-haspopup=true>Parts and consumables</a><div class="nav-dropdown"><a href="/consumables">All parts, by machine</a><a href="/band-knives-leather-splitting">Band knives</a><a href="/felts">Felts</a><a href="/tannery-toggle-clips">Toggle clips</a><a href="/buffing-paper-itas-abrasivi">Buffing paper</a><a href="/leather-decoration">Transfer films and foils</a></div></li>
 <li><a href="/innovative" aria-haspopup=true>Tools and gauges</a><div class="nav-dropdown"><a href="/innovative">All tools</a><a href="/pneumatic-hand-shears">Pneumatic hand shears</a><a href="/calati-thickness-gauges">Calati thickness gauges</a><a href="/softness-tester-st300">Softness tester ST300</a><a href="/moisture-meter">Moisture meter</a><a href="/measuring">Measuring equipment</a></div></li>
 <li><a href="/about">About</a></li>
@@ -369,7 +369,7 @@
   <div class="pillar reveal">
     <div class="pillar-num">01</div>
     <span class="pillar-icon">✦</span>
-    <h3>Italian Design & Construction</h3>
+    <h3 aria-level="2">Italian Design & Construction</h3>
     <p>Precision-engineered in Italy for optimal performance. Designed for cutting leather, textile, foam, and other materials with unbeatable accuracy.</p>
   </div>
   <div class="pillar reveal reveal-delay-1">
@@ -401,7 +401,7 @@
         <img decoding="async" width="1350" height="1350" class="pc-img"
           src="media/w112.webp"
           alt="NeraPRO"
-          onerror="this.parentElement.innerHTML='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;color:rgba(232,114,26,0.3);font-family:Barlow Condensed,sans-serif;font-size:11px;letter-spacing:0.2em;text-align:center\'>PRODUCT<br>PHOTO</div>'">
+          onerror="this.parentElement.innerHTML='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;color:rgba(232,114,26,0.3);font-family:Barlow Condensed,'Barlow Condensed Fallback',sans-serif;font-size:11px;letter-spacing:0.2em;text-align:center\'>PRODUCT<br>PHOTO</div>'">
       </div>
       <div class="pc-body">
         <div class="pc-title">NeraPRO</div>
@@ -414,7 +414,7 @@
         <img decoding="async" loading="lazy" width="1080" height="1080" class="pc-img"
           src="media/w113.webp"
           alt="FP862M"
-          onerror="this.parentElement.innerHTML='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;color:rgba(232,114,26,0.3);font-family:Barlow Condensed,sans-serif;font-size:11px;letter-spacing:0.2em;text-align:center\'>PRODUCT<br>PHOTO</div>'">
+          onerror="this.parentElement.innerHTML='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;color:rgba(232,114,26,0.3);font-family:Barlow Condensed,'Barlow Condensed Fallback',sans-serif;font-size:11px;letter-spacing:0.2em;text-align:center\'>PRODUCT<br>PHOTO</div>'">
       </div>
       <div class="pc-body">
         <div class="pc-title">FP862M</div>
@@ -427,7 +427,7 @@
         <img decoding="async" loading="lazy" width="1080" height="1080" class="pc-img"
           src="media/w114.webp"
           alt="FP862MT"
-          onerror="this.parentElement.innerHTML='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;color:rgba(232,114,26,0.3);font-family:Barlow Condensed,sans-serif;font-size:11px;letter-spacing:0.2em;text-align:center\'>PRODUCT<br>PHOTO</div>'">
+          onerror="this.parentElement.innerHTML='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;color:rgba(232,114,26,0.3);font-family:Barlow Condensed,'Barlow Condensed Fallback',sans-serif;font-size:11px;letter-spacing:0.2em;text-align:center\'>PRODUCT<br>PHOTO</div>'">
       </div>
       <div class="pc-body">
         <div class="pc-title">FP862MT</div>
@@ -440,7 +440,7 @@
         <img decoding="async" loading="lazy" width="1080" height="1080" class="pc-img"
           src="media/w115.webp"
           alt="RS1 Finished Leather"
-          onerror="this.parentElement.innerHTML='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;color:rgba(232,114,26,0.3);font-family:Barlow Condensed,sans-serif;font-size:11px;letter-spacing:0.2em;text-align:center\'>PRODUCT<br>PHOTO</div>'">
+          onerror="this.parentElement.innerHTML='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;color:rgba(232,114,26,0.3);font-family:Barlow Condensed,'Barlow Condensed Fallback',sans-serif;font-size:11px;letter-spacing:0.2em;text-align:center\'>PRODUCT<br>PHOTO</div>'">
       </div>
       <div class="pc-body">
         <div class="pc-title">RS1 for Finished Leather & Textile</div>
@@ -453,7 +453,7 @@
         <img decoding="async" loading="lazy" width="1080" height="1080" class="pc-img"
           src="media/w116.webp"
           alt="FP 503 Crust Leather"
-          onerror="this.parentElement.innerHTML='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;color:rgba(232,114,26,0.3);font-family:Barlow Condensed,sans-serif;font-size:11px;letter-spacing:0.2em;text-align:center\'>PRODUCT<br>PHOTO</div>'">
+          onerror="this.parentElement.innerHTML='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;color:rgba(232,114,26,0.3);font-family:Barlow Condensed,'Barlow Condensed Fallback',sans-serif;font-size:11px;letter-spacing:0.2em;text-align:center\'>PRODUCT<br>PHOTO</div>'">
       </div>
       <div class="pc-body">
         <div class="pc-title">FP 503 for Crust & Finished Leather</div>
@@ -466,7 +466,7 @@
         <img decoding="async" loading="lazy" width="1080" height="1080" class="pc-img"
           src="media/w117.webp"
           alt="FP 862 Lime Wet Blue"
-          onerror="this.parentElement.innerHTML='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;color:rgba(232,114,26,0.3);font-family:Barlow Condensed,sans-serif;font-size:11px;letter-spacing:0.2em;text-align:center\'>PRODUCT<br>PHOTO</div>'">
+          onerror="this.parentElement.innerHTML='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;color:rgba(232,114,26,0.3);font-family:Barlow Condensed,'Barlow Condensed Fallback',sans-serif;font-size:11px;letter-spacing:0.2em;text-align:center\'>PRODUCT<br>PHOTO</div>'">
       </div>
       <div class="pc-body">
         <div class="pc-title">FP 862 for LIME & WET BLUE</div>
@@ -792,9 +792,9 @@
 <div class="footer-brand"><a href="/"><img src="/logo-kymera-footer.webp" width="250" height="230" alt="Kymera Group" loading="lazy" style="height:92px;width:auto;display:block;margin-bottom:16px"></a>
 <p>Tannery machines, spare parts and consumables, shipped from Zanè, Vicenza, to 70+ countries. Member of <a href="https://www.assomac.it" target="_blank" rel="noopener">Assomac</a>.</p>
 <address class="footer-contact"><a href="tel:+3904451922315">+39 0445 192 2315</a><a href="https://wa.me/393205731618" target="_blank" rel="noopener">WhatsApp +39 320 573 1618</a><a href="mailto:info@kymeragroup.it">info@kymeragroup.it</a></address></div>
-<div class="footer-col"><h4>Machines</h4><ul><li><a href="/machines-available">Machines in stock</a></li><li><a href="/reconditioning">Reconditioning and service</a></li><li><a href="/sell">Sell your machine</a></li><li><a href="/labequipment">Lab machines</a></li><li><a href="/lab-drums">Lab drums</a></li><li><a href="/the-balloon">The Balloon</a></li><li><a href="/filters">Wastewater filters</a></li></ul></div>
-<div class="footer-col"><h4>Parts and tools</h4><ul><li><a href="/consumables">All parts, by machine</a></li><li><a href="/band-knives-leather-splitting">Band knives</a></li><li><a href="/felts">Felts</a></li><li><a href="/tannery-toggle-clips">Toggle clips</a></li><li><a href="/buffing-paper-itas-abrasivi">Buffing paper</a></li><li><a href="/leather-decoration">Transfer films and foils</a></li><li><a href="/pneumatic-hand-shears">Pneumatic hand shears</a></li><li><a href="/calati-thickness-gauges">Calati thickness gauges</a></li><li><a href="/softness-tester-st300">Softness tester ST300</a></li><li><a href="/moisture-meter">Moisture meter</a></li><li><a href="/measuring">Measuring equipment</a></li></ul></div>
-<div class="footer-col"><h4>Company</h4><ul><li><a href="/about">About Kymera</a></li><li><a href="/reconditioning">Reconditioning and service</a></li><li><a href="/blog">Blog</a></li><li><a href="/contact">Contact</a></li></ul></div>
+<div class="footer-col"><p class="fh">Machines</p><ul><li><a href="/machines-available">Machines in stock</a></li><li><a href="/reconditioning">Reconditioning and service</a></li><li><a href="/guide-used-tannery-machines">How to check a used machine</a></li><li><a href="/sell">Sell your machine</a></li><li><a href="/labequipment">Lab machines</a></li><li><a href="/lab-drums">Lab drums</a></li><li><a href="/the-balloon">The Balloon</a></li><li><a href="/filters">Wastewater filters</a></li></ul></div>
+<div class="footer-col"><p class="fh">Parts and tools</p><ul><li><a href="/consumables">All parts, by machine</a></li><li><a href="/band-knives-leather-splitting">Band knives</a></li><li><a href="/felts">Felts</a></li><li><a href="/tannery-toggle-clips">Toggle clips</a></li><li><a href="/buffing-paper-itas-abrasivi">Buffing paper</a></li><li><a href="/leather-decoration">Transfer films and foils</a></li><li><a href="/pneumatic-hand-shears">Pneumatic hand shears</a></li><li><a href="/calati-thickness-gauges">Calati thickness gauges</a></li><li><a href="/softness-tester-st300">Softness tester ST300</a></li><li><a href="/moisture-meter">Moisture meter</a></li><li><a href="/measuring">Measuring equipment</a></li></ul></div>
+<div class="footer-col"><p class="fh">Company</p><ul><li><a href="/about">About Kymera</a></li><li><a href="/reconditioning">Reconditioning and service</a></li><li><a href="/blog">Blog</a></li><li><a href="/contact">Contact</a></li></ul></div>
 </div>
 <div class="footer-bottom"><p>© 2026 Kymera Srl, P.IVA 03973550241. Via G. Leopardi 51/52, 36010 Zanè (VI), Italy</p>
 <div class="footer-legal"><a href="https://www.iubenda.com/privacy-policy/88731423" target="_blank" rel="noopener">Privacy Policy</a><a href="https://www.iubenda.com/privacy-policy/88731423/cookie-policy" target="_blank" rel="noopener">Cookie Policy</a></div>

@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8"><script src="/kymera-analytics.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preload" href="/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/barlow-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <title>Lab Drums in Stainless Steel | Kymera Group</title>
 <meta name="description" content="Stainless steel laboratory drums for small-batch leather testing — tanning, dyeing and neutralizing, with interlayer heating and circulating models.">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -19,15 +21,13 @@
 <meta name="twitter:title" content="Lab Drums in Stainless Steel | Kymera Group">
 <meta name="twitter:description" content="Stainless steel laboratory drums for small-batch leather testing — tanning, dyeing and neutralizing, with interlayer heating and circulating models.">
 <meta name="twitter:image" content="https://www.kymeragroup.it/img-labdrums-hero.jpg">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.kymeragroup.it/"},{"@type":"ListItem","position":2,"name":"Machinery","item":"https://www.kymeragroup.it/machinery"},{"@type":"ListItem","position":3,"name":"Lab Drums","item":"https://www.kymeragroup.it/lab-drums"}]}
-</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.kymeragroup.it/"},{"@type":"ListItem","position":2,"name":"Machinery","item":"https://www.kymeragroup.it/machinery"},{"@type":"ListItem","position":3,"name":"Lab Drums","item":"https://www.kymeragroup.it/lab-drums"}]}</script>
 
 <link rel="stylesheet" href="/kymera.css">
 <style>
   .hero { padding-top: 108px; background: var(--black); display: grid; grid-template-columns: 1fr 1fr; min-height: 88vh; overflow: hidden; }
   .hero-left { padding: 80px 60px 80px 80px; display: flex; flex-direction: column; justify-content: center; }
-  .hero h1 { font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: clamp(52px,5.5vw,82px); line-height: 0.95; color: white; text-transform: none; margin-bottom: 20px; }
+  .hero h1 { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 900; font-size: clamp(52px,5.5vw,82px); line-height: 0.95; color: white; text-transform: none; margin-bottom: 20px; }
   .hero h1 em { color: var(--orange); font-style: normal; }
   .hero p { font-size: 16px; font-weight: 300; line-height: 1.7; color:rgba(255,255,255,0.66); max-width: 420px; margin-bottom: 36px; }
   .hero-right { position: relative; overflow: hidden; }
@@ -46,8 +46,8 @@
   .models-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 3px; margin-top: 60px; }
   .model-card { background: var(--dark); overflow: hidden; }
   .model-header { padding: 36px 40px 28px; border-bottom: 1px solid rgba(255,255,255,0.06); display: flex; align-items: center; gap: 20px; }
-  .model-letter { width: 56px; height: 56px; background: var(--orange); display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: 26px; color: white; flex-shrink: 0; }
-  .model-header h3 { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 26px; text-transform: none; color: white; letter-spacing: 0.05em; margin-bottom: 4px; }
+  .model-letter { width: 56px; height: 56px; background: var(--orange); display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 900; font-size: 26px; color: white; flex-shrink: 0; }
+  .model-header h3 { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 800; font-size: 26px; text-transform: none; color: white; letter-spacing: 0.05em; margin-bottom: 4px; }
   .model-header p { font-size: 15px; color:rgba(255,255,255,0.66); letter-spacing: 0; }
   .model-img-wrap { height: 240px; overflow: hidden; background: #1a1a1a; display: flex; align-items: center; justify-content: center; padding: 24px; }
   .model-img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
@@ -56,24 +56,24 @@
   .specs-table tr { border-bottom: 1px solid rgba(255,255,255,0.05); }
   .specs-table td { padding: 10px 0; font-size: 16px; }
   .specs-table td:first-child { color:rgba(255,255,255,0.66); font-weight: 400; width: 45%; }
-  .specs-table td:last-child { color: white; font-weight: 500; font-family: 'Barlow Condensed',sans-serif; font-size: 16px; letter-spacing: 0; }
+  .specs-table td:last-child { color: white; font-weight: 500; font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-size: 16px; letter-spacing: 0; }
 
   /* APPLICATIONS */
   .applications { background: var(--black); padding: 100px 80px; }
   .app-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 3px; margin-top: 60px; }
   .app-card { background: var(--dark2); padding: 40px 36px; border: 1px solid rgba(255,255,255,0.04); transition: border-color 0.2s, background 0.2s; }
   .app-card:hover { border-color: rgba(232,114,26,0.25); background: rgba(232,114,26,0.03); }
-  .app-num { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 0; color: var(--orange); margin-bottom: 16px; }
-  .app-card h4 { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 20px; text-transform: none; color: white; letter-spacing: 0.04em; margin-bottom: 10px; }
+  .app-num { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 0; color: var(--orange); margin-bottom: 16px; }
+  .app-card h4 { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 700; font-size: 20px; text-transform: none; color: white; letter-spacing: 0.04em; margin-bottom: 10px; }
   .app-card p { font-size: 16px; font-weight: 300; line-height: 1.6; color:rgba(255,255,255,0.66); }
 
   /* TECH DATA */
-  .techdata { padding: 100px 80px; background: #f5f3ee; }
+  .techdata { padding: 100px 80px; background: #F3F4F4; }
   .td-list { display: flex; flex-direction: column; gap: 60px; margin-top: 60px; }
   .td-card { background: white; border-top: 3px solid var(--orange); box-shadow: 0 2px 0 rgba(0,0,0,0.04); }
   .td-head { padding: 28px 40px; display: flex; align-items: center; gap: 20px; border-bottom: 1px solid rgba(0,0,0,0.08); }
-  .td-letter { width: 52px; height: 52px; background: var(--orange); display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: 24px; color: white; flex-shrink: 0; }
-  .td-head h3 { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 26px; text-transform: none; color: var(--black); letter-spacing: 0.04em; margin-bottom: 2px; line-height: 1; }
+  .td-letter { width: 52px; height: 52px; background: var(--orange); display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 900; font-size: 24px; color: white; flex-shrink: 0; }
+  .td-head h3 { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 800; font-size: 26px; text-transform: none; color: var(--black); letter-spacing: 0.04em; margin-bottom: 2px; line-height: 1; }
   .td-head p { font-size: 15px; color: rgba(0,0,0,0.68); letter-spacing: 0; text-transform: none; font-weight: 600; }
   .td-table-wrap { padding: 32px 40px 40px; overflow-x: auto; }
   .td-table-wrap img { display: block; width: 100%; max-width: 100%; height: auto; min-width: 720px; }
@@ -81,7 +81,7 @@
   /* FORM */
   .form-section { background: var(--white); padding: 100px 80px; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
   .form-left p { font-size: 16px; font-weight: 300; line-height: 1.8; color: #666; margin-top: 20px; margin-bottom: 32px; }
-  .form-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 32px; text-transform: none; color: var(--black); margin-bottom: 32px; }
+  .form-title { font-family: 'Barlow Condensed','Barlow Condensed Fallback',sans-serif; font-weight: 800; font-size: 32px; text-transform: none; color: var(--black); margin-bottom: 32px; }
 </style>
 <link rel="stylesheet" href="/kymera-base.css">
 <link rel="stylesheet" href="/inner.css">
@@ -93,7 +93,7 @@
 <a href="/" class="nav-logo"><img src="/logo-kymera.webp" width="250" height="230" alt="Kymera Group home" style="width:auto;display:block;filter:brightness(0) invert(1)"></a>
 <button class="nav-burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
 <ul class="nav-links">
-<li><a href="/machinery" aria-haspopup=true>Machines</a><div class="nav-dropdown"><a href="/machinery">All machinery</a><a href="/machines-available">Machines in stock</a><a href="/reconditioning">Reconditioning and service</a><a href="/sell">Sell your machine</a><a href="/labequipment">Lab machines</a><a href="/lab-drums">Lab drums</a><a href="/the-balloon">The Balloon</a><a href="/filters">Wastewater filters</a></div></li>
+<li><a href="/machinery" aria-haspopup=true>Machines</a><div class="nav-dropdown"><a href="/machinery">All machinery</a><a href="/machines-available">Machines in stock</a><a href="/reconditioning">Reconditioning and service</a><a href="/guide-used-tannery-machines">How to check a used machine</a><a href="/sell">Sell your machine</a><a href="/labequipment">Lab machines</a><a href="/lab-drums">Lab drums</a><a href="/the-balloon">The Balloon</a><a href="/filters">Wastewater filters</a></div></li>
 <li><a href="/consumables" aria-haspopup=true>Parts and consumables</a><div class="nav-dropdown"><a href="/consumables">All parts, by machine</a><a href="/band-knives-leather-splitting">Band knives</a><a href="/felts">Felts</a><a href="/tannery-toggle-clips">Toggle clips</a><a href="/buffing-paper-itas-abrasivi">Buffing paper</a><a href="/leather-decoration">Transfer films and foils</a></div></li>
 <li><a href="/innovative" aria-haspopup=true>Tools and gauges</a><div class="nav-dropdown"><a href="/innovative">All tools</a><a href="/pneumatic-hand-shears">Pneumatic hand shears</a><a href="/calati-thickness-gauges">Calati thickness gauges</a><a href="/softness-tester-st300">Softness tester ST300</a><a href="/moisture-meter">Moisture meter</a><a href="/measuring">Measuring equipment</a></div></li>
 <li><a href="/about">About</a></li>
@@ -113,7 +113,7 @@
     <p>Reliable and competitive solution for laboratory and small-production leather needs. Interlayer heating, circulating, temperature-controlled drums for precise small-batch testing.</p>
     <div style="display:flex;gap:16px;">
       <a href="#models" class="btn-primary">View Models</a>
-      <a href="#request" style="color:rgba(255,255,255,0.66);text-decoration:none;font-family:'Barlow',sans-serif;font-size:13px;letter-spacing:0;text-transform:none;display:flex;align-items:center;gap:8px;" onmouseover="this.style.color='#E8721A'" onmouseout="this.style.color='rgba(255,255,255,0.5)'">Request Quote</a>
+      <a href="#request" style="color:rgba(255,255,255,0.66);text-decoration:none;font-family:'Barlow','Barlow Fallback',sans-serif;font-size:17px;text-decoration:underline;text-underline-offset:5px;" onmouseover="this.style.color='#E8721A'" onmouseout="this.style.color='rgba(255,255,255,0.5)'">Request Quote</a>
     </div>
   </div>
   <div class="hero-right">
@@ -253,7 +253,7 @@
     <h2 class="section-title" style="color:white;">Suitable for All<br>Wet Operations</h2>
   </div>
   <div class="app-grid">
-    <div class="app-card reveal"><div class="app-num">01</div><h4>Preparation</h4><p>Soaking, liming and unhairing processes for raw hides before tanning operations.</p></div>
+    <div class="app-card reveal"><div class="app-num">01</div><h4 aria-level="3">Preparation</h4><p>Soaking, liming and unhairing processes for raw hides before tanning operations.</p></div>
     <div class="app-card reveal reveal-delay-1"><div class="app-num">02</div><h4>Tanning</h4><p>Chromium, vegetable and alternative tanning in precise, controlled temperature conditions.</p></div>
     <div class="app-card reveal reveal-delay-2"><div class="app-num">03</div><h4>Neutralizing</h4><p>Post-tanning pH adjustment and neutralizing operations for all leather types.</p></div>
     <div class="app-card reveal"><div class="app-num">04</div><h4>Dyeing</h4><p>Small-batch dyeing tests to develop and validate new colours and formulations before scale-up.</p></div>
@@ -316,9 +316,9 @@
 <div class="footer-brand"><a href="/"><img src="/logo-kymera-footer.webp" width="250" height="230" alt="Kymera Group" loading="lazy" style="height:92px;width:auto;display:block;margin-bottom:16px"></a>
 <p>Tannery machines, spare parts and consumables, shipped from Zanè, Vicenza, to 70+ countries. Member of <a href="https://www.assomac.it" target="_blank" rel="noopener">Assomac</a>.</p>
 <address class="footer-contact"><a href="tel:+3904451922315">+39 0445 192 2315</a><a href="https://wa.me/393205731618" target="_blank" rel="noopener">WhatsApp +39 320 573 1618</a><a href="mailto:info@kymeragroup.it">info@kymeragroup.it</a></address></div>
-<div class="footer-col"><h4>Machines</h4><ul><li><a href="/machines-available">Machines in stock</a></li><li><a href="/reconditioning">Reconditioning and service</a></li><li><a href="/sell">Sell your machine</a></li><li><a href="/labequipment">Lab machines</a></li><li><a href="/lab-drums">Lab drums</a></li><li><a href="/the-balloon">The Balloon</a></li><li><a href="/filters">Wastewater filters</a></li></ul></div>
-<div class="footer-col"><h4>Parts and tools</h4><ul><li><a href="/consumables">All parts, by machine</a></li><li><a href="/band-knives-leather-splitting">Band knives</a></li><li><a href="/felts">Felts</a></li><li><a href="/tannery-toggle-clips">Toggle clips</a></li><li><a href="/buffing-paper-itas-abrasivi">Buffing paper</a></li><li><a href="/leather-decoration">Transfer films and foils</a></li><li><a href="/pneumatic-hand-shears">Pneumatic hand shears</a></li><li><a href="/calati-thickness-gauges">Calati thickness gauges</a></li><li><a href="/softness-tester-st300">Softness tester ST300</a></li><li><a href="/moisture-meter">Moisture meter</a></li><li><a href="/measuring">Measuring equipment</a></li></ul></div>
-<div class="footer-col"><h4>Company</h4><ul><li><a href="/about">About Kymera</a></li><li><a href="/reconditioning">Reconditioning and service</a></li><li><a href="/blog">Blog</a></li><li><a href="/contact">Contact</a></li></ul></div>
+<div class="footer-col"><p class="fh">Machines</p><ul><li><a href="/machines-available">Machines in stock</a></li><li><a href="/reconditioning">Reconditioning and service</a></li><li><a href="/guide-used-tannery-machines">How to check a used machine</a></li><li><a href="/sell">Sell your machine</a></li><li><a href="/labequipment">Lab machines</a></li><li><a href="/lab-drums">Lab drums</a></li><li><a href="/the-balloon">The Balloon</a></li><li><a href="/filters">Wastewater filters</a></li></ul></div>
+<div class="footer-col"><p class="fh">Parts and tools</p><ul><li><a href="/consumables">All parts, by machine</a></li><li><a href="/band-knives-leather-splitting">Band knives</a></li><li><a href="/felts">Felts</a></li><li><a href="/tannery-toggle-clips">Toggle clips</a></li><li><a href="/buffing-paper-itas-abrasivi">Buffing paper</a></li><li><a href="/leather-decoration">Transfer films and foils</a></li><li><a href="/pneumatic-hand-shears">Pneumatic hand shears</a></li><li><a href="/calati-thickness-gauges">Calati thickness gauges</a></li><li><a href="/softness-tester-st300">Softness tester ST300</a></li><li><a href="/moisture-meter">Moisture meter</a></li><li><a href="/measuring">Measuring equipment</a></li></ul></div>
+<div class="footer-col"><p class="fh">Company</p><ul><li><a href="/about">About Kymera</a></li><li><a href="/reconditioning">Reconditioning and service</a></li><li><a href="/blog">Blog</a></li><li><a href="/contact">Contact</a></li></ul></div>
 </div>
 <div class="footer-bottom"><p>© 2026 Kymera Srl, P.IVA 03973550241. Via G. Leopardi 51/52, 36010 Zanè (VI), Italy</p>
 <div class="footer-legal"><a href="https://www.iubenda.com/privacy-policy/88731423" target="_blank" rel="noopener">Privacy Policy</a><a href="https://www.iubenda.com/privacy-policy/88731423/cookie-policy" target="_blank" rel="noopener">Cookie Policy</a></div>
