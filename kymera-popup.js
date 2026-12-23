@@ -65,7 +65,7 @@
   }
   .pm-text {
     font-size: 14px; font-weight: 300; line-height: 1.65;
-    color: rgba(255,255,255,0.55); margin-bottom: 22px;
+    color:rgba(255,255,255,0.66); margin-bottom: 22px;
     font-family: 'Barlow', sans-serif;
   }
   .pm-specs {
@@ -78,7 +78,7 @@
     padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,0.06);
     font-family: 'Barlow', sans-serif; font-size: 12px;
   }
-  .pm-specs li span:first-child { color: rgba(255,255,255,0.4); font-weight: 400; letter-spacing: 0.05em; text-transform: uppercase; font-size: 11px; }
+  .pm-specs li span:first-child { color:rgba(255,255,255,0.66); font-weight: 400; letter-spacing: 0.05em; text-transform: uppercase; font-size: 11px; }
   .pm-specs li span:last-child  { color: white; font-weight: 600; }
   .pm-meta {
     display: flex; flex-direction: column; gap: 9px; margin-bottom: 22px;
@@ -86,7 +86,7 @@
   }
   .pm-meta-row {
     display: flex; align-items: center; gap: 10px;
-    font-size: 12px; color: rgba(255,255,255,0.5);
+    font-size: 12px; color:rgba(255,255,255,0.66);
     font-family: 'Barlow', sans-serif;
   }
   .pm-meta-row .dot { width: 6px; height: 6px; background: var(--orange, #E8721A); flex-shrink: 0; }

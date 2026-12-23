@@ -2,11 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<script src="kymera-analytics.js"></script>
+<script src="/kymera-analytics.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Spare Parts & Consumables | Kymera Group</title>
 <meta name="description" content="Original spare parts and consumables for every major tannery machine — felts, blades, toggles, transfer films, buffing paper and buffing rolls. Made in Italy.">
-<meta name="keywords" content="tannery spare parts, leather consumables, felts, blades, toggles, transfer film">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Kymera Group">
 <link rel="canonical" href="https://www.kymeragroup.it/consumables">
@@ -25,8 +24,6 @@
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.kymeragroup.it/"},{"@type":"ListItem","position":2,"name":"Consumables","item":"https://www.kymeragroup.it/consumables"}]}
 </script>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   :root {
@@ -82,9 +79,9 @@
   .breadcrumb {
     display: flex; align-items: center; gap: 8px; margin-bottom: 24px;
   }
-  .breadcrumb a { font-size: 12px; color: rgba(255,255,255,0.3); text-decoration: none; letter-spacing: 0.1em; text-transform: uppercase; transition: color 0.2s; }
+  .breadcrumb a { font-size: 12px; color:rgba(255,255,255,0.66); text-decoration: none; letter-spacing: 0.1em; text-transform: uppercase; transition: color 0.2s; }
   .breadcrumb a:hover { color: var(--orange); }
-  .breadcrumb span { color: rgba(255,255,255,0.15); font-size: 12px; }
+  .breadcrumb span { color:rgba(255,255,255,0.66); font-size: 12px; }
   .breadcrumb .current { color: var(--orange); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; }
   .page-hero-left h1 {
     font-family: 'Barlow Condensed', sans-serif; font-weight: 900;
@@ -93,7 +90,7 @@
     margin-bottom: 20px;
   }
   .page-hero-left h1 em { color: var(--orange); font-style: normal; }
-  .page-hero-left p { font-size: 16px; font-weight: 300; line-height: 1.7; color: rgba(255,255,255,0.5); max-width: 420px; }
+  .page-hero-left p { font-size: 16px; font-weight: 300; line-height: 1.7; color:rgba(255,255,255,0.66); max-width: 420px; }
   .page-hero-right {
     position: relative; overflow: hidden;
     background: var(--dark);
@@ -108,7 +105,7 @@
     display: flex; align-items: center; justify-content: center;
     padding: 20px; font-family: 'Barlow Condensed', sans-serif;
     font-weight: 700; font-size: 12px; letter-spacing: 0.15em;
-    text-transform: uppercase; color: rgba(255,255,255,0.25);
+    text-transform: uppercase; color:rgba(255,255,255,0.66);
     border: 1px solid rgba(255,255,255,0.04);
     transition: background 0.2s, color 0.2s;
     cursor: default; text-align: center;
@@ -122,7 +119,7 @@
   .marquee-bar { background: var(--orange); overflow: hidden; height: 44px; display: flex; align-items: center; }
   .marquee-track { display: flex; animation: marquee 25s linear infinite; white-space: nowrap; }
   .marquee-track span { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: white; padding: 0 32px; }
-  .marquee-track span.sep { color: rgba(255,255,255,0.4); padding: 0; }
+  .marquee-track span.sep { color:rgba(255,255,255,0.66); padding: 0; }
   @keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
 
   /* ── FILTERS ── */
@@ -136,14 +133,14 @@
   .filter-btn {
     font-family: 'Barlow Condensed', sans-serif; font-weight: 600;
     font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase;
-    color: rgba(255,255,255,0.35); background: none; border: none;
+    color:rgba(255,255,255,0.66); background: none; border: none;
     padding: 18px 24px; cursor: pointer; white-space: nowrap;
     border-bottom: 2px solid transparent; transition: color 0.2s, border-color 0.2s;
   }
   .filter-btn:hover { color: rgba(255,255,255,0.7); }
   .filter-btn.active { color: var(--orange); border-bottom-color: var(--orange); }
   .filters-count {
-    margin-left: auto; font-size: 12px; color: rgba(255,255,255,0.25);
+    margin-left: auto; font-size: 12px; color:rgba(255,255,255,0.66);
     letter-spacing: 0.1em; text-transform: uppercase; padding: 0 0 0 32px;
     white-space: nowrap;
   }
@@ -204,7 +201,7 @@
     color: white; line-height: 1; margin-bottom: 20px;
   }
   .cta-strip-left h2 em { color: var(--orange); font-style: normal; }
-  .cta-strip-left p { font-size: 16px; font-weight: 300; line-height: 1.7; color: rgba(255,255,255,0.45); max-width: 440px; }
+  .cta-strip-left p { font-size: 16px; font-weight: 300; line-height: 1.7; color:rgba(255,255,255,0.66); max-width: 440px; }
   .cta-strip-right { display: flex; flex-direction: column; gap: 20px; }
   .contact-row {
     display: flex; align-items: center; gap: 20px; padding: 24px;
@@ -218,13 +215,13 @@
     display: flex; align-items: center; justify-content: center;
     font-size: 16px; flex-shrink: 0;
   }
-  .contact-label { font-size: 11px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,255,255,0.3); margin-bottom: 4px; }
+  .contact-label { font-size: 11px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color:rgba(255,255,255,0.66); margin-bottom: 4px; }
   .contact-value { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 18px; color: white; letter-spacing: 0.02em; text-decoration: none; }
   .contact-value:hover { color: var(--orange); }
   .cta-btns { display: flex; gap: 12px; margin-top: 8px; }
   .btn-primary { background: var(--orange); color: white; text-decoration: none; padding: 16px 36px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 14px; letter-spacing: 0.15em; text-transform: uppercase; display: inline-block; transition: background 0.2s; }
   .btn-primary:hover { background: var(--orange-light); }
-  .btn-outline { border: 1px solid rgba(255,255,255,0.15); color: rgba(255,255,255,0.5); padding: 16px 36px; text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 14px; letter-spacing: 0.15em; text-transform: uppercase; transition: border-color 0.2s, color 0.2s; }
+  .btn-outline { border: 1px solid rgba(255,255,255,0.15); color:rgba(255,255,255,0.66); padding: 16px 36px; text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 14px; letter-spacing: 0.15em; text-transform: uppercase; transition: border-color 0.2s, color 0.2s; }
   .btn-outline:hover { border-color: var(--orange); color: var(--orange); }
 
   /* ── FOOTER ── */
@@ -232,16 +229,16 @@
   .footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 60px; margin-bottom: 60px; }
   .footer-brand h3 { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 28px; color: white; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px; }
   .footer-brand h3 span { color: var(--orange); }
-  .footer-brand .tagline { font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; color: rgba(255,255,255,0.3); margin-bottom: 20px; }
-  .footer-brand p { font-size: 14px; font-weight: 300; line-height: 1.7; color: rgba(255,255,255,0.35); max-width: 280px; }
-  .footer-col h4 { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-bottom: 20px; }
+  .footer-brand .tagline { font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; color:rgba(255,255,255,0.66); margin-bottom: 20px; }
+  .footer-brand p { font-size: 14px; font-weight: 300; line-height: 1.7; color:rgba(255,255,255,0.66); max-width: 280px; }
+  .footer-col h4 { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color:rgba(255,255,255,0.66); margin-bottom: 20px; }
   .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
-  .footer-col ul a { font-size: 14px; color: rgba(255,255,255,0.45); text-decoration: none; transition: color 0.2s; }
+  .footer-col ul a { font-size: 14px; color:rgba(255,255,255,0.66); text-decoration: none; transition: color 0.2s; }
   .footer-col ul a:hover { color: var(--orange); }
   .footer-bottom { padding-top: 28px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between; align-items: center; }
-  .footer-bottom p { font-size: 12px; color: rgba(255,255,255,0.2); }
+  .footer-bottom p { font-size: 12px; color:rgba(255,255,255,0.66); }
   .footer-socials { display: flex; gap: 12px; }
-  .social-btn { width: 34px; height: 34px; border: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.3); text-decoration: none; font-size: 13px; font-weight: 600; transition: border-color 0.2s, color 0.2s; }
+  .social-btn { width: 34px; height: 34px; border: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; color:rgba(255,255,255,0.66); text-decoration: none; font-size: 13px; font-weight: 600; transition: border-color 0.2s, color 0.2s; }
   .social-btn:hover { border-color: var(--orange); color: var(--orange); }
 
   /* ── REVEAL ── */
@@ -251,9 +248,28 @@
   .reveal-delay-2 { transition-delay: 0.1s; }
   .reveal-delay-3 { transition-delay: 0.15s; }
 </style>
-<link rel="stylesheet" href="kymera.css">
+<link rel="stylesheet" href="/kymera.css">
+<link rel="stylesheet" href="/kymera-base.css">
 </head>
 <body>
+<!--nav-->
+<a class="skip" href="#content">Skip to content</a>
+<nav aria-label="Main">
+<a href="/" class="nav-logo"><img src="/logo-kymera.webp" width="250" height="230" alt="Kymera Group home" style="width:auto;display:block;filter:brightness(0) invert(1)"></a>
+<button class="nav-burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<ul class="nav-links">
+<li><a href="/machinery" aria-haspopup=true>Machines</a><div class="nav-dropdown"><a href="/machinery">All machinery</a><a href="/machines-available">Machines in stock</a><a href="/reconditioning">Reconditioning and service</a><a href="/sell">Sell your machine</a><a href="/labequipment">Lab machines</a><a href="/lab-drums">Lab drums</a><a href="/the-balloon">The Balloon</a><a href="/filters">Wastewater filters</a></div></li>
+<li><a href="/consumables" aria-haspopup=true>Parts and consumables</a><div class="nav-dropdown"><a href="/consumables">All parts, by machine</a><a href="/band-knives-leather-splitting">Band knives</a><a href="/felts">Felts</a><a href="/tannery-toggle-clips">Toggle clips</a><a href="/buffing-paper-itas-abrasivi">Buffing paper</a><a href="/leather-decoration">Transfer films and foils</a></div></li>
+<li><a href="/innovative" aria-haspopup=true>Tools and gauges</a><div class="nav-dropdown"><a href="/innovative">All tools</a><a href="/pneumatic-hand-shears">Pneumatic hand shears</a><a href="/calati-thickness-gauges">Calati thickness gauges</a><a href="/softness-tester-st300">Softness tester ST300</a><a href="/moisture-meter">Moisture meter</a><a href="/measuring">Measuring equipment</a></div></li>
+<li><a href="/easy-pay">Easy Pay</a></li>
+<li><a href="/about">About</a></li>
+<li><a href="/blog">Blog</a></li>
+<li><a href="/contact" class="nav-cta-mobile" style="background:var(--orange);margin:20px 24px 0;padding:16px!important;text-align:center">Contact us</a></li>
+</ul>
+<a href="/contact" class="nav-cta">Contact us</a>
+</nav>
+<span id="content"></span>
+<!--/nav-->
 
 <!-- NAV + FOOTER injected by kymera-nav.js -->
 
@@ -262,7 +278,7 @@
   <div class="page-hero-inner">
     <div class="page-hero-left">
       <div class="breadcrumb">
-        <a href="index.html">Home</a>
+        <a href="/">Home</a>
         <span>/</span>
         <span class="current">Spare Parts & Consumables</span>
       </div>
@@ -273,9 +289,9 @@
       <div class="hero-categories-preview">
         <div class="hcp-item highlight">Splitting</div>
         <div class="hcp-item">Shaving</div>
-        <a class="hcp-item highlight" href="tannery-toggle-clips.html">Toggle Clips</a>
-        <a class="hcp-item" href="buffing-paper-itas-abrasivi.html">Buffing<br>Paper</a>
-        <div class="hcp-item highlight">DRUM PARTS</div>
+        <a class="hcp-item highlight" href="/tannery-toggle-clips">Toggle Clips</a>
+        <a class="hcp-item" href="/buffing-paper-itas-abrasivi">Buffing<br>Paper</a>
+        <div class="hcp-item highlight">Drum parts</div>
         <div class="hcp-item">Wringer</div>
         <div class="hcp-item">Vacuum<br>Dryer</div>
         <div class="hcp-item highlight">Transfer<br>Film</div>
@@ -289,26 +305,6 @@
 </div>
 
 <!-- MARQUEE -->
-<div class="marquee-bar">
-  <div class="marquee-track">
-    <span>Toggling Clips</span><span class="sep">·</span>
-    <span>Band Knives</span><span class="sep">·</span>
-    <span>Felts & Fabrics</span><span class="sep">·</span>
-    <span>Transfer Film</span><span class="sep">·</span>
-    <span>Buffing Rolls</span><span class="sep">·</span>
-    <span>Splitting Blades</span><span class="sep">·</span>
-    <span>Press Plates</span><span class="sep">·</span>
-    <span>Vacuum Seals</span><span class="sep">·</span>
-    <span>Toggling Clips</span><span class="sep">·</span>
-    <span>Band Knives</span><span class="sep">·</span>
-    <span>Felts & Fabrics</span><span class="sep">·</span>
-    <span>Transfer Film</span><span class="sep">·</span>
-    <span>Buffing Rolls</span><span class="sep">·</span>
-    <span>Splitting Blades</span><span class="sep">·</span>
-    <span>Press Plates</span><span class="sep">·</span>
-    <span>Vacuum Seals</span><span class="sep">·</span>
-  </div>
-</div>
 
 <!-- FILTERS -->
 <div class="filters-bar">
@@ -323,8 +319,8 @@
 <section class="products-section">
   <div class="products-grid" id="products-grid">
 
-    <a href="tannery-toggle-clips.html" class="product-card reveal" data-cat="consumable">
-      <div class="card-img-wrap"><img class="card-img" src="toggling-clips-consumables.avif" alt="Toggling clips for leather drying and stretching"></div>
+    <a href="/tannery-toggle-clips" class="product-card reveal" data-cat="consumable">
+      <div class="card-img-wrap"><img decoding="async" width="700" height="700" class="card-img" src="toggling-clips-consumables.avif" alt="Toggling clips for leather drying and stretching"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">01</div>
@@ -333,8 +329,8 @@
       </div>
     </a>
 
-    <a href="measuring.html" class="product-card reveal reveal-delay-1" data-cat="measurement">
-      <div class="card-img-wrap"><img class="card-img" src="media/w023.webp" alt="Softness Tester ST300 — leather measuring equipment"></div>
+    <a href="/measuring" class="product-card reveal reveal-delay-1" data-cat="measurement">
+      <div class="card-img-wrap"><img decoding="async" width="900" height="675" class="card-img" src="media/w023.webp" alt="Softness Tester ST300 — leather measuring equipment"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">02</div>
@@ -343,18 +339,18 @@
       </div>
     </a>
 
-    <a href="drums.html" class="product-card reveal reveal-delay-2" data-cat="machine">
-      <div class="card-img-wrap"><img class="card-img" src="media/w024.webp" alt="Tannery drum — Drums Parts category"></div>
+    <a href="/drums" class="product-card reveal reveal-delay-2" data-cat="machine">
+      <div class="card-img-wrap"><img decoding="async" loading="lazy" width="900" height="675" class="card-img" src="media/w024.webp" alt="Tannery drum — Drums Parts category"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">03</div>
-        <div class="card-title">DRUMS PARTS</div>
+        <div class="card-title">Drum parts</div>
         <div class="card-cta">Learn more</div>
       </div>
     </a>
 
-    <a href="fleshingmachine.html" class="product-card reveal reveal-delay-3" data-cat="machine">
-      <div class="card-img-wrap"><img class="card-img" src="sp-fleshing-blades.avif" alt="Helical fleshing blades for a leather fleshing machine"></div>
+    <a href="/fleshingmachine" class="product-card reveal reveal-delay-3" data-cat="machine">
+      <div class="card-img-wrap"><img decoding="async" loading="lazy" width="640" height="640" class="card-img" src="sp-fleshing-blades.avif" alt="Helical fleshing blades for a leather fleshing machine"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">04</div>
@@ -363,8 +359,8 @@
       </div>
     </a>
 
-    <a href="wringer.html" class="product-card reveal" data-cat="machine">
-      <div class="card-img-wrap"><img class="card-img" src="sp-wringer.webp" alt="Wringer (sammying machine / wet press) felt-covered rollers — spare parts"></div>
+    <a href="/wringer" class="product-card reveal" data-cat="machine">
+      <div class="card-img-wrap"><img decoding="async" loading="lazy" width="400" height="300" class="card-img" src="sp-wringer.webp" alt="Wringer (sammying machine / wet press) felt-covered rollers — spare parts"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">05</div>
@@ -373,18 +369,18 @@
       </div>
     </a>
 
-    <a href="spare-parts-splitting-machine.html" class="product-card reveal reveal-delay-1" data-cat="machine">
-      <div class="card-img-wrap"><img class="card-img" src="sp-splitting-diagram.webp" alt="Splitting machine technical diagram — jaw plates, ring roller, transport roller, blade pushers and scrapers"></div>
+    <a href="/spare-parts-splitting-machine" class="product-card reveal reveal-delay-1" data-cat="machine">
+      <div class="card-img-wrap"><img decoding="async" loading="lazy" width="1100" height="825" class="card-img" src="sp-splitting-diagram.webp" alt="Splitting machine technical diagram — jaw plates, ring roller, transport roller, blade pushers and scrapers"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">06</div>
-        <div class="card-title">SPLITTING MACHINE PARTS</div>
+        <div class="card-title">Splitting machine parts</div>
         <div class="card-cta">Learn more</div>
       </div>
     </a>
 
-    <a href="shavingmachine.html" class="product-card reveal reveal-delay-2" data-cat="machine">
-      <div class="card-img-wrap"><img class="card-img" src="img-shaving-blade-coil.avif" alt="Shaving Machine Parts — blades, grinding stones, copper kulking tape, leather detachers and blade cylinders"></div>
+    <a href="/shavingmachine" class="product-card reveal reveal-delay-2" data-cat="machine">
+      <div class="card-img-wrap"><img decoding="async" loading="lazy" width="420" height="420" class="card-img" src="img-shaving-blade-coil.avif" alt="Shaving Machine Parts — blades, grinding stones, copper kulking tape, leather detachers and blade cylinders"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">07</div>
@@ -393,8 +389,8 @@
       </div>
     </a>
 
-    <a href="vaccumdryer.html" class="product-card reveal reveal-delay-3" data-cat="machine">
-      <div class="card-img-wrap"><img class="card-img" src="sp-vacuum-pump.webp" alt="Liquid-ring vacuum pump for a leather vacuum dryer" style="object-fit:contain;background:#eef0f2;"></div>
+    <a href="/vacuum-dryer" class="product-card reveal reveal-delay-3" data-cat="machine">
+      <div class="card-img-wrap"><img decoding="async" loading="lazy" width="988" height="838" class="card-img" src="sp-vacuum-pump.webp" alt="Liquid-ring vacuum pump for a leather vacuum dryer" style="object-fit:contain;background:#eef0f2;"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">08</div>
@@ -403,8 +399,8 @@
       </div>
     </a>
 
-    <a href="settingout.html" class="product-card reveal" data-cat="machine">
-      <div class="card-img-wrap"><img class="card-img" src="sp-settingout-diagram.avif" alt="Setting out machine roller diagram for leather" style="object-fit:contain;background:#fff;"></div>
+    <a href="/settingout" class="product-card reveal" data-cat="machine">
+      <div class="card-img-wrap"><img decoding="async" loading="lazy" width="420" height="418" class="card-img" src="sp-settingout-diagram.avif" alt="Setting out machine roller diagram for leather" style="object-fit:contain;background:#fff;"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">09</div>
@@ -413,18 +409,18 @@
       </div>
     </a>
 
-    <a href="buffingmachine.html" class="product-card reveal reveal-delay-1" data-cat="machine">
-      <div class="card-img-wrap"><img class="card-img" src="media/w025.webp" alt="Rolls of abrasive buffing paper for leather buffing machines"></div>
+    <a href="/buffingmachine" class="product-card reveal reveal-delay-1" data-cat="machine">
+      <div class="card-img-wrap"><img decoding="async" loading="lazy" width="640" height="480" class="card-img" src="media/w025.webp" alt="Rolls of abrasive buffing paper for leather buffing machines"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">10</div>
-        <div class="card-title">BUFFING MACHINE PARTS</div>
+        <div class="card-title">Buffing machine parts</div>
         <div class="card-cta">Learn more</div>
       </div>
     </a>
 
-    <a href="rollercoater.html" class="product-card reveal reveal-delay-2" data-cat="machine">
-      <div class="card-img-wrap"><img class="card-img" src="sp-rollercoater-engraved.avif" alt="Engraved rollers for leather roller coating machines"></div>
+    <a href="/rollercoater" class="product-card reveal reveal-delay-2" data-cat="machine">
+      <div class="card-img-wrap"><img decoding="async" loading="lazy" width="640" height="640" class="card-img" src="sp-rollercoater-engraved.avif" alt="Engraved rollers for leather roller coating machines"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">11</div>
@@ -433,8 +429,8 @@
       </div>
     </a>
 
-    <a href="sprayline.html" class="product-card reveal reveal-delay-3" data-cat="machine">
-      <div class="card-img-wrap"><img class="card-img" src="sp-automatic-spray-guns.webp" alt="Spray Line"></div>
+    <a href="/sprayline" class="product-card reveal reveal-delay-3" data-cat="machine">
+      <div class="card-img-wrap"><img decoding="async" loading="lazy" width="1714" height="1070" class="card-img" src="sp-automatic-spray-guns.webp" alt="Spray Line"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">12</div>
@@ -443,8 +439,8 @@
       </div>
     </a>
 
-    <a href="polishingmachine.html" class="product-card reveal" data-cat="machine">
-      <div class="card-img-wrap"><img class="card-img" src="sp-polishing-cloth.avif" alt="Polishing cylinder for a leather polishing machine"></div>
+    <a href="/polishingmachine" class="product-card reveal" data-cat="machine">
+      <div class="card-img-wrap"><img decoding="async" loading="lazy" width="640" height="640" class="card-img" src="sp-polishing-cloth.avif" alt="Polishing cylinder for a leather polishing machine"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">13</div>
@@ -453,8 +449,8 @@
       </div>
     </a>
 
-    <a href="stakingmachine.html" class="product-card reveal reveal-delay-1" data-cat="machine">
-      <div class="card-img-wrap"><img class="card-img" src="sp-staking-pins.avif" alt="Pin plates for a leather staking machine"></div>
+    <a href="/stakingmachine" class="product-card reveal reveal-delay-1" data-cat="machine">
+      <div class="card-img-wrap"><img decoding="async" loading="lazy" width="900" height="900" class="card-img" src="sp-staking-pins.avif" alt="Pin plates for a leather staking machine"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">14</div>
@@ -463,8 +459,8 @@
       </div>
     </a>
 
-    <a href="embossingpress.html" class="product-card reveal reveal-delay-2" data-cat="machine">
-      <div class="card-img-wrap"><img class="card-img" src="sp-rotarypress.webp" alt="Rotary embossing press plates and felts for leather"></div>
+    <a href="/embossingpress" class="product-card reveal reveal-delay-2" data-cat="machine">
+      <div class="card-img-wrap"><img decoding="async" loading="lazy" width="400" height="300" class="card-img" src="sp-rotarypress.webp" alt="Rotary embossing press plates and felts for leather"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">15</div>
@@ -473,8 +469,8 @@
       </div>
     </a>
 
-    <a href="hydraulicpress.html" class="product-card reveal reveal-delay-3" data-cat="machine">
-      <div class="card-img-wrap"><img class="card-img" src="img-hydraulicpress-felt.webp" alt="Hydraulic press for embossing leather — wool felt plate"></div>
+    <a href="/hydraulicpress" class="product-card reveal reveal-delay-3" data-cat="machine">
+      <div class="card-img-wrap"><img decoding="async" loading="lazy" width="1046" height="920" class="card-img" src="img-hydraulicpress-felt.webp" alt="Hydraulic press for embossing leather — wool felt plate"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">16</div>
@@ -483,17 +479,17 @@
       </div>
     </a>
 
-    <a href="measuringmachine.html" class="product-card reveal" data-cat="measurement">
-      <div class="card-img-wrap"><img class="card-img" src="sp-measuring-tape.webp" alt="Thermal printing tape rolls for a leather measuring machine" style="object-fit:contain;background:#fff;"></div>
+    <a href="/measuringmachine" class="product-card reveal" data-cat="measurement">
+      <div class="card-img-wrap"><img decoding="async" loading="lazy" width="600" height="600" class="card-img" src="sp-measuring-tape.webp" alt="Thermal printing tape rolls for a leather measuring machine" style="object-fit:contain;background:#fff;"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">17</div>
-        <div class="card-title">MEASURING MACHINE PARTS</div>
+        <div class="card-title">Measuring machine parts</div>
         <div class="card-cta">Learn more</div>
       </div>
     </a>
 
-    <a href="leather-decoration.html" class="product-card reveal reveal-delay-1" data-cat="consumable">
+    <a href="/leather-decoration" class="product-card reveal reveal-delay-1" data-cat="consumable">
       <div class="card-img-wrap"><div class="card-img" style="background: conic-gradient(from 200deg at 40% 40%, #e0c275 0deg, #b88a3a 90deg, #f8e3a8 180deg, #8e6520 270deg, #e0c275 360deg);" role="img" aria-label="Gold foil for leather surface decoration"></div></div>
       <div class="card-overlay"></div>
       <div class="card-body">
@@ -503,8 +499,8 @@
       </div>
     </a>
 
-    <a href="buffing-paper-itas-abrasivi.html" class="product-card reveal reveal-delay-2" data-cat="consumable">
-      <div class="card-img-wrap"><img class="card-img" src="media/itas/itas-slitting-rolls.webp" alt="Itas Abrasivi buffing paper rolls for leather buffing machines" loading="lazy"></div>
+    <a href="/buffing-paper-itas-abrasivi" class="product-card reveal reveal-delay-2" data-cat="consumable">
+      <div class="card-img-wrap"><img decoding="async" width="760" height="568" class="card-img" src="media/itas/itas-slitting-rolls.webp" alt="Itas Abrasivi buffing paper rolls for leather buffing machines" loading="lazy"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">19</div>
@@ -514,7 +510,7 @@
     </a>
 
     <a href="#contact" class="product-card reveal reveal-delay-3" data-cat="machine">
-      <div class="card-img-wrap"><img class="card-img" src="sp-other.webp" alt="Other"></div>
+      <div class="card-img-wrap"><img decoding="async" loading="lazy" width="400" height="300" class="card-img" src="sp-other.webp" alt="Other"></div>
       <div class="card-overlay"></div>
       <div class="card-body">
         <div class="card-num">20</div>
@@ -533,7 +529,7 @@
     <p>Our team has access to a vast network of suppliers and manufacturers. If you need a specific spare part or consumable not listed here, get in touch and we'll source it for you.</p>
     <div class="cta-btns" style="margin-top:36px;">
       <a href="mailto:info@kymeragroup.it" class="btn-primary">Email Us</a>
-      <a href="index.html" class="btn-outline">Back to Home</a>
+      <a href="/" class="btn-outline">Back to Home</a>
     </div>
   </div>
   <div class="cta-strip-right">
@@ -584,7 +580,22 @@
     document.getElementById('count').textContent = visible + ' product' + (visible !== 1 ? 's' : '');
   }
 </script>
-<script src="kymera-nav.js"></script>
-<script src="kymera-site.js" defer></script>
+<!--footer-->
+<footer>
+<div class="footer-top">
+<div class="footer-brand"><a href="/"><img src="/logo-kymera-footer.webp" width="250" height="230" alt="Kymera Group" loading="lazy" style="height:92px;width:auto;display:block;margin-bottom:16px"></a>
+<p>Tannery machines, spare parts and consumables, shipped from Zanè, Vicenza, to 70+ countries. Member of <a href="https://www.assomac.it" target="_blank" rel="noopener">Assomac</a>.</p>
+<address class="footer-contact"><a href="tel:+3904451922315">+39 0445 192 2315</a><a href="https://wa.me/393205731618" target="_blank" rel="noopener">WhatsApp +39 320 573 1618</a><a href="mailto:info@kymeragroup.it">info@kymeragroup.it</a></address></div>
+<div class="footer-col"><h4>Machines</h4><ul><li><a href="/machines-available">Machines in stock</a></li><li><a href="/reconditioning">Reconditioning and service</a></li><li><a href="/sell">Sell your machine</a></li><li><a href="/labequipment">Lab machines</a></li><li><a href="/lab-drums">Lab drums</a></li><li><a href="/the-balloon">The Balloon</a></li><li><a href="/filters">Wastewater filters</a></li></ul></div>
+<div class="footer-col"><h4>Parts and tools</h4><ul><li><a href="/consumables">All parts, by machine</a></li><li><a href="/band-knives-leather-splitting">Band knives</a></li><li><a href="/felts">Felts</a></li><li><a href="/tannery-toggle-clips">Toggle clips</a></li><li><a href="/buffing-paper-itas-abrasivi">Buffing paper</a></li><li><a href="/leather-decoration">Transfer films and foils</a></li><li><a href="/pneumatic-hand-shears">Pneumatic hand shears</a></li><li><a href="/calati-thickness-gauges">Calati thickness gauges</a></li><li><a href="/softness-tester-st300">Softness tester ST300</a></li><li><a href="/moisture-meter">Moisture meter</a></li><li><a href="/measuring">Measuring equipment</a></li></ul></div>
+<div class="footer-col"><h4>Company</h4><ul><li><a href="/about">About Kymera</a></li><li><a href="/easy-pay">Kymera Easy Pay</a></li><li><a href="/reconditioning">Reconditioning and service</a></li><li><a href="/blog">Blog</a></li><li><a href="/contact">Contact</a></li></ul></div>
+</div>
+<div class="footer-bottom"><p>© 2026 Kymera Srl, P.IVA 03973550241. Via G. Leopardi 51/52, 36010 Zanè (VI), Italy</p>
+<div class="footer-legal"><a href="https://www.iubenda.com/privacy-policy/88731423" target="_blank" rel="noopener">Privacy Policy</a><a href="https://www.iubenda.com/privacy-policy/88731423/cookie-policy" target="_blank" rel="noopener">Cookie Policy</a></div>
+<div class="footer-socials"><a href="https://www.facebook.com/tannery.industry" class="social-btn" aria-label="Facebook">f</a><a href="https://www.linkedin.com/company/kymera-group" class="social-btn" aria-label="LinkedIn">in</a><a href="https://www.instagram.com/kymeragroup/" class="social-btn" aria-label="Instagram">ig</a><a href="https://www.youtube.com/user/alexburlando" class="social-btn" aria-label="YouTube">yt</a></div></div>
+</footer>
+<!--/footer-->
+<script src="/kymera-nav.js" defer></script>
+<script src="/kymera-site.js" defer></script>
 </body>
 </html>

@@ -19,13 +19,13 @@
   .kq-t{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:26px;line-height:1.1;text-transform:uppercase;margin:0 0 20px;padding-right:40px}
   .kq-g{display:grid;grid-template-columns:1fr 1fr;gap:12px}
   .kq-g .full{grid-column:1/-1}
-  .kq-g label{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:6px}
+  .kq-g label{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,0.66);margin-bottom:6px}
   .kq-g input,.kq-g textarea{width:100%;box-sizing:border-box;background:#0f0f0f;border:1px solid rgba(255,255,255,.12);color:#fff;padding:11px 12px;font:inherit;font-size:14px}
   .kq-g input:focus,.kq-g textarea:focus{outline:none;border-color:#E8721A}
   .kq-g textarea{min-height:130px;resize:vertical}
   .kq-btn{margin-top:18px;width:100%;background:#E8721A;color:#fff;border:none;padding:15px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:14px;letter-spacing:.15em;text-transform:uppercase;cursor:pointer}
   .kq-btn:disabled{opacity:.6;cursor:default}
-  .kq-alt{margin-top:14px;font-size:13px;color:rgba(255,255,255,.5);display:flex;gap:16px;flex-wrap:wrap}
+  .kq-alt{margin-top:14px;font-size:13px;color:rgba(255,255,255,0.66);display:flex;gap:16px;flex-wrap:wrap}
   .kq-alt a{color:#E8721A;text-decoration:none}
   .kq-ok{display:none;margin-top:16px;padding:14px;border:1px solid #2a9a4a;color:#7fdc9a;font-size:14px}
   @media(max-width:560px){.kq-g{grid-template-columns:1fr}.kq-box{padding:30px 20px}}`;
@@ -83,20 +83,21 @@
     <form name="enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="enquiry"><input type="hidden" name="subject"><p hidden><input name="bot-field"></p>
       <div class="kq-g">
-        <div><label>Name *</label><input name="name" required></div>
-        <div><label>Company *</label><input name="company" required></div>
-        <div><label>Email *</label><input name="email" type="email" required></div>
-        <div><label>Phone / WhatsApp</label><input name="phone"></div>
-        <div class="full"><label>Country</label><input name="country"></div>
-        <div class="full"><label>Message *</label><textarea name="message" required></textarea></div>
+        <div><label for="kq1">Name *</label><input id="kq1" name="name" required></div>
+        <div><label for="kq2">Company *</label><input id="kq2" name="company" required></div>
+        <div><label for="kq3">Email *</label><input id="kq3" name="email" type="email" required></div>
+        <div><label for="kq4">Phone / WhatsApp</label><input id="kq4" name="phone"></div>
+        <div class="full"><label for="kq5">Country</label><input id="kq5" name="country"></div>
+        <div class="full"><label for="kq6">Message *</label><textarea id="kq6" name="message" required></textarea></div>
       </div>
-      <button class="kq-btn" type="submit">Send enquiry →</button>
-      <div class="kq-ok">✓ Thank you — your enquiry has been sent. We reply within 24 hours.</div>
+      <button class="kq-btn" type="submit">Send enquiry</button>
+      <div class="kq-ok">Enquiry sent. We reply within 24 hours on business days.</div>
       <div class="kq-alt"><a class="kq-wa-link" href="https://wa.me/${WA}" target="_blank" rel="noopener">WhatsApp +39 320 573 1618</a><a class="kq-mail" href="mailto:${MAIL}">Or write from your email app</a></div>
     </form></div>`;
   document.body.appendChild(ov);
   const qf = ov.querySelector('form');
-  const close = () => { ov.classList.remove('open'); document.body.style.overflow = ''; };
+  let lastFocus;
+  const close = () => { ov.classList.remove('open'); document.body.style.overflow = ''; if (lastFocus) lastFocus.focus(); };
   ov.addEventListener('click', e => { if (e.target === ov) close(); });
   ov.querySelector('.kq-x').addEventListener('click', close);
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && ov.classList.contains('open')) close(); });
@@ -110,7 +111,7 @@
       qf.querySelector('.kq-ok').style.display = 'block';
       btn.textContent = '✓ Sent';
     } catch (err) {
-      btn.disabled = false; btn.textContent = 'Send enquiry →';
+      btn.disabled = false; btn.textContent = 'Send enquiry';
       location.href = toMailto(new FormData(qf), qf.subject.value || 'Website enquiry');
     }
   });
@@ -118,13 +119,14 @@
   function openEnquiry(subject, body, href) {
     document.querySelectorAll('.pm-overlay.open').forEach(o => o.classList.remove('open'));
     qf.reset();
-    const b = qf.querySelector('.kq-btn'); b.disabled = false; b.textContent = 'Send enquiry →';
+    const b = qf.querySelector('.kq-btn'); b.disabled = false; b.textContent = 'Send enquiry';
     qf.querySelector('.kq-ok').style.display = 'none';
     qf.subject.value = subject;
     ov.querySelector('#kq-t').textContent = subject.replace(/^(Quote Request|Request|Enquiry)\s*[-—–:]\s*/i, '') || 'Request a quote';
     qf.message.value = (body || '').replace(/\n*Kind regards,?\s*$/i, '').trim();
     ov.querySelector('.kq-mail').href = href;
     ov.querySelector('.kq-wa-link').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(subject);
+    lastFocus = document.activeElement;
     ov.classList.add('open');
     document.body.style.overflow = 'hidden';
     setTimeout(() => qf.name.focus(), 50);

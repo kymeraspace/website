@@ -30,23 +30,6 @@
 
   function ready(fn) { document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn) : fn(); }
 
-  // Clean internal links: "felts.html" -> "felts", "index.html" -> "/" (canonical URLs are extensionless)
-  var RENAME = { vaccumdryer: 'vacuum-dryer' };
-  function cleanLinks() {
-    if (!/(^|\.)kymeragroup\.it$/.test(location.hostname)) return; // only on the live domain (keeps local/preview navigation working)
-    var as = document.querySelectorAll('a[href]');
-    for (var i = 0; i < as.length; i++) {
-      var h = as[i].getAttribute('href');
-      if (!h || /^(https?:|mailto:|tel:|#|\/\/|javascript:)/i.test(h)) continue;
-      var m = h.match(/^(\.?\/)?([^?#]*?)\.html([?#].*)?$/i);
-      if (!m) continue;
-      var page = m[2], rest = m[3] || '';
-      if (/(^|\/)index$/i.test(page)) page = page.replace(/index$/i, '');
-      if (RENAME[page]) page = RENAME[page];
-      as[i].setAttribute('href', '/' + page + rest);
-    }
-  }
-
   // Banner language: Italian / Spanish / English
   var LNG = (navigator.language || 'en').slice(0, 2).toLowerCase();
   var TXT = {
@@ -98,7 +81,6 @@
       });
     }
     addFooterLink(); setTimeout(addFooterLink, 800);
-    cleanLinks(); setTimeout(cleanLinks, 800); window.addEventListener('load', cleanLinks);
 
     // Machine page view
     if (/\/machine-[^/]+$/.test(location.pathname.replace(/\.html$/, ''))) {

@@ -12,11 +12,11 @@
   display: flex; align-items: center; gap: 10px;
   font-family: 'Barlow Condensed', sans-serif; font-weight: 600;
   font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase;
-  color: rgba(255,255,255,0.35); margin-bottom: 36px;
+  color:rgba(255,255,255,0.66); margin-bottom: 36px;
 }
-.art-breadcrumb a { color: rgba(255,255,255,0.55); text-decoration: none; transition: color 0.2s; }
+.art-breadcrumb a { color:rgba(255,255,255,0.66); text-decoration: none; transition: color 0.2s; }
 .art-breadcrumb a:hover { color: var(--orange); }
-.art-breadcrumb span.sep { color: rgba(255,255,255,0.2); }
+.art-breadcrumb span.sep { color:rgba(255,255,255,0.66); }
 .art-cat {
   display: inline-block; background: var(--orange); color: white;
   font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
@@ -40,7 +40,7 @@
   font-size: 17px; color: white; flex-shrink: 0;
 }
 .art-author-name { font-size: 14px; font-weight: 600; color: white; }
-.art-author-meta { font-size: 12px; color: rgba(255,255,255,0.4); margin-top: 2px; }
+.art-author-meta { font-size: 12px; color:rgba(255,255,255,0.66); margin-top: 2px; }
 
 .art-feature-img {
   max-width: 980px; margin: -28px auto 0; padding: 0 40px;
@@ -111,7 +111,7 @@
   font-size: clamp(30px,3.5vw,46px); text-transform: uppercase;
   color: white; line-height: 1; margin-bottom: 16px;
 }
-.art-cta p { color: rgba(255,255,255,0.5); font-size: 16px; font-weight: 300; margin-bottom: 28px; }
+.art-cta p { color:rgba(255,255,255,0.66); font-size: 16px; font-weight: 300; margin-bottom: 28px; }
 .art-cta a.art-cta-btn {
   display: inline-block; background: var(--orange); color: white;
   font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
