@@ -1,4 +1,4 @@
-/* Home, stock, reconditioning, Easy Pay and about pages */
+/* Home, stock, reconditioning and about pages */
 .wrap{max-width:1320px;margin:0 auto;padding:0 48px}
 .p{color:var(--ink);font-size:18px;line-height:1.6;font-weight:400}
 .p h1,.p h2,.p h3{font-family:'Barlow Condensed',sans-serif;line-height:1.02;color:inherit}
@@ -79,10 +79,6 @@
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
 .two.top{align-items:start}
 .two img{width:100%;height:auto;display:block}
-.kep{background:var(--orange);color:#111}
-.kep .lead{color:#111}
-.kep .btn-dark{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;background:#111;color:#fff;text-decoration:none;font:700 18px 'Barlow Condensed',sans-serif}
-.kep .btn-dark:hover{background:#2c3032}
 .facts{list-style:none;font-size:21px;font-weight:500}
 .facts li{padding:16px 0;border-bottom:1px solid rgba(0,0,0,.35)}
 .facts li:first-child{border-top:1px solid rgba(0,0,0,.35)}

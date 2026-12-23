@@ -27,7 +27,7 @@ MENU = [
         ('Toggle clips', '/tannery-toggle-clips'), ('Buffing paper', '/buffing-paper-itas-abrasivi'), ('Transfer films and foils', '/leather-decoration')]),
     ('Tools and gauges', '/innovative', [('All tools', '/innovative'), ('Pneumatic hand shears', '/pneumatic-hand-shears'), ('Calati thickness gauges', '/calati-thickness-gauges'),
         ('Softness tester ST300', '/softness-tester-st300'), ('Moisture meter', '/moisture-meter'), ('Measuring equipment', '/measuring')]),
-    ('Easy Pay', '/easy-pay', []), ('About', '/about', []), ('Blog', '/blog', []),
+    ('About', '/about', []), ('Blog', '/blog', []),
 ]
 
 def nav():
@@ -50,7 +50,7 @@ def footer():
             '<p>Tannery machines, spare parts and consumables, shipped from Zanè, Vicenza, to 70+ countries. Member of <a href="https://www.assomac.it" target="_blank" rel="noopener">Assomac</a>.</p>\n'
             '<address class="footer-contact"><a href="tel:+3904451922315">+39 0445 192 2315</a><a href="https://wa.me/393205731618" target="_blank" rel="noopener">WhatsApp +39 320 573 1618</a><a href="mailto:info@kymeragroup.it">info@kymeragroup.it</a></address></div>\n'
             + col('Machines', MENU[0][2][1:]) + col('Parts and tools', MENU[1][2] + MENU[2][2][1:])
-            + col('Company', [('About Kymera', '/about'), ('Kymera Easy Pay', '/easy-pay'), ('Reconditioning and service', '/reconditioning'), ('Blog', '/blog'), ('Contact', '/contact')])
+            + col('Company', [('About Kymera', '/about'), ('Reconditioning and service', '/reconditioning'), ('Blog', '/blog'), ('Contact', '/contact')])
             + f'</div>\n<div class="footer-bottom"><p>© {year} Kymera Srl, P.IVA 03973550241. Via G. Leopardi 51/52, 36010 Zanè (VI), Italy</p>\n'
             '<div class="footer-legal"><a href="https://www.iubenda.com/privacy-policy/88731423" target="_blank" rel="noopener">Privacy Policy</a><a href="https://www.iubenda.com/privacy-policy/88731423/cookie-policy" target="_blank" rel="noopener">Cookie Policy</a></div>\n'
             '<div class="footer-socials"><a href="https://www.facebook.com/tannery.industry" class="social-btn" aria-label="Facebook">f</a><a href="https://www.linkedin.com/company/kymera-group" class="social-btn" aria-label="LinkedIn">in</a>'
