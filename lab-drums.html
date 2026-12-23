@@ -27,7 +27,7 @@
 <style>
   .hero { padding-top: 108px; background: var(--black); display: grid; grid-template-columns: 1fr 1fr; min-height: 88vh; overflow: hidden; }
   .hero-left { padding: 80px 60px 80px 80px; display: flex; flex-direction: column; justify-content: center; }
-  .hero h1 { font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: clamp(52px,5.5vw,82px); line-height: 0.95; color: white; text-transform: uppercase; margin-bottom: 20px; }
+  .hero h1 { font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: clamp(52px,5.5vw,82px); line-height: 0.95; color: white; text-transform: none; margin-bottom: 20px; }
   .hero h1 em { color: var(--orange); font-style: normal; }
   .hero p { font-size: 16px; font-weight: 300; line-height: 1.7; color:rgba(255,255,255,0.66); max-width: 420px; margin-bottom: 36px; }
   .hero-right { position: relative; overflow: hidden; }
@@ -39,7 +39,7 @@
   .intro-features { display: flex; flex-direction: column; gap: 0; }
   .intro-feat { display: flex; align-items: center; gap: 14px; padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,0.06); }
   .intro-dot { width: 8px; height: 8px; background: var(--orange); flex-shrink: 0; }
-  .intro-feat span { font-size: 15px; font-weight: 400; color:rgba(255,255,255,0.66); }
+  .intro-feat span { font-size: 16px; font-weight: 400; color:rgba(255,255,255,0.66); }
 
   /* MODELS */
   .models { padding: 100px 80px; background: var(--white); }
@@ -47,25 +47,25 @@
   .model-card { background: var(--dark); overflow: hidden; }
   .model-header { padding: 36px 40px 28px; border-bottom: 1px solid rgba(255,255,255,0.06); display: flex; align-items: center; gap: 20px; }
   .model-letter { width: 56px; height: 56px; background: var(--orange); display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: 26px; color: white; flex-shrink: 0; }
-  .model-header h3 { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 26px; text-transform: uppercase; color: white; letter-spacing: 0.05em; margin-bottom: 4px; }
-  .model-header p { font-size: 12px; color:rgba(255,255,255,0.66); letter-spacing: 0.08em; }
+  .model-header h3 { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 26px; text-transform: none; color: white; letter-spacing: 0.05em; margin-bottom: 4px; }
+  .model-header p { font-size: 15px; color:rgba(255,255,255,0.66); letter-spacing: 0; }
   .model-img-wrap { height: 240px; overflow: hidden; background: #1a1a1a; display: flex; align-items: center; justify-content: center; padding: 24px; }
   .model-img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
   .model-specs { padding: 28px 40px 36px; }
   .specs-table { width: 100%; border-collapse: collapse; }
   .specs-table tr { border-bottom: 1px solid rgba(255,255,255,0.05); }
-  .specs-table td { padding: 10px 0; font-size: 13px; }
+  .specs-table td { padding: 10px 0; font-size: 16px; }
   .specs-table td:first-child { color:rgba(255,255,255,0.66); font-weight: 400; width: 45%; }
-  .specs-table td:last-child { color: white; font-weight: 500; font-family: 'Barlow Condensed',sans-serif; font-size: 15px; letter-spacing: 0.03em; }
+  .specs-table td:last-child { color: white; font-weight: 500; font-family: 'Barlow Condensed',sans-serif; font-size: 16px; letter-spacing: 0; }
 
   /* APPLICATIONS */
   .applications { background: var(--black); padding: 100px 80px; }
   .app-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 3px; margin-top: 60px; }
   .app-card { background: var(--dark2); padding: 40px 36px; border: 1px solid rgba(255,255,255,0.04); transition: border-color 0.2s, background 0.2s; }
   .app-card:hover { border-color: rgba(232,114,26,0.25); background: rgba(232,114,26,0.03); }
-  .app-num { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 11px; letter-spacing: 0.2em; color: var(--orange); margin-bottom: 16px; }
-  .app-card h4 { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 20px; text-transform: uppercase; color: white; letter-spacing: 0.04em; margin-bottom: 10px; }
-  .app-card p { font-size: 14px; font-weight: 300; line-height: 1.6; color:rgba(255,255,255,0.66); }
+  .app-num { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 0; color: var(--orange); margin-bottom: 16px; }
+  .app-card h4 { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 20px; text-transform: none; color: white; letter-spacing: 0.04em; margin-bottom: 10px; }
+  .app-card p { font-size: 16px; font-weight: 300; line-height: 1.6; color:rgba(255,255,255,0.66); }
 
   /* TECH DATA */
   .techdata { padding: 100px 80px; background: #f5f3ee; }
@@ -73,19 +73,20 @@
   .td-card { background: white; border-top: 3px solid var(--orange); box-shadow: 0 2px 0 rgba(0,0,0,0.04); }
   .td-head { padding: 28px 40px; display: flex; align-items: center; gap: 20px; border-bottom: 1px solid rgba(0,0,0,0.08); }
   .td-letter { width: 52px; height: 52px; background: var(--orange); display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: 24px; color: white; flex-shrink: 0; }
-  .td-head h3 { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 26px; text-transform: uppercase; color: var(--black); letter-spacing: 0.04em; margin-bottom: 2px; line-height: 1; }
-  .td-head p { font-size: 12px; color: rgba(0,0,0,0.45); letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; }
+  .td-head h3 { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 26px; text-transform: none; color: var(--black); letter-spacing: 0.04em; margin-bottom: 2px; line-height: 1; }
+  .td-head p { font-size: 15px; color: rgba(0,0,0,0.68); letter-spacing: 0; text-transform: none; font-weight: 600; }
   .td-table-wrap { padding: 32px 40px 40px; overflow-x: auto; }
   .td-table-wrap img { display: block; width: 100%; max-width: 100%; height: auto; min-width: 720px; }
 
   /* FORM */
   .form-section { background: var(--white); padding: 100px 80px; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
   .form-left p { font-size: 16px; font-weight: 300; line-height: 1.8; color: #666; margin-top: 20px; margin-bottom: 32px; }
-  .form-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 32px; text-transform: uppercase; color: var(--black); margin-bottom: 32px; }
+  .form-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 32px; text-transform: none; color: var(--black); margin-bottom: 32px; }
 </style>
 <link rel="stylesheet" href="/kymera-base.css">
+<link rel="stylesheet" href="/inner.css">
 </head>
-<body>
+<body class="in">
 <!--nav-->
 <a class="skip" href="#content">Skip to content</a>
 <nav aria-label="Main">
@@ -113,7 +114,7 @@
     <p>Reliable and competitive solution for laboratory and small-production leather needs. Interlayer heating, circulating, temperature-controlled drums for precise small-batch testing.</p>
     <div style="display:flex;gap:16px;">
       <a href="#models" class="btn-primary">View Models</a>
-      <a href="#request" style="color:rgba(255,255,255,0.66);text-decoration:none;font-family:'Barlow',sans-serif;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;display:flex;align-items:center;gap:8px;" onmouseover="this.style.color='#E8721A'" onmouseout="this.style.color='rgba(255,255,255,0.5)'">Request Quote →</a>
+      <a href="#request" style="color:rgba(255,255,255,0.66);text-decoration:none;font-family:'Barlow',sans-serif;font-size:13px;letter-spacing:0;text-transform:none;display:flex;align-items:center;gap:8px;" onmouseover="this.style.color='#E8721A'" onmouseout="this.style.color='rgba(255,255,255,0.5)'">Request Quote</a>
     </div>
   </div>
   <div class="hero-right">
@@ -283,7 +284,7 @@
         </div>
         <div class="form-field full"><label for="fld-6">Message</label><textarea id="fld-6" name="message" placeholder="Describe your production volume, leather types and specific requirements..."></textarea></div>
       </div>
-      <button type="submit" class="form-submit">Send Request →</button>
+      <button type="submit" class="form-submit">Send Request</button>
       <div class="form-success" id="form-success">✓ Thank you! We will contact you as soon as possible.</div>
     </form>
   </div>

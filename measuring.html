@@ -70,17 +70,17 @@
   /* ── HERO (split) ── */
   .hero { padding-top: 108px; background: var(--black); display: grid; grid-template-columns: 1fr 1fr; min-height: 100vh; overflow: hidden; }
   .hero-left { padding: 80px 60px 80px 80px; display: flex; flex-direction: column; justify-content: center; z-index: 2; }
-  .hero h1 { font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: clamp(56px,6vw,88px); line-height: 0.95; color: white; text-transform: uppercase; margin-bottom: 20px; }
+  .hero h1 { font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: clamp(56px,6vw,88px); line-height: 0.95; color: white; text-transform: none; margin-bottom: 20px; }
   .hero h1 em { color: var(--orange); font-style: normal; }
   .hero-sub { font-size: 16px; font-weight: 300; line-height: 1.7; color:rgba(255,255,255,0.66); max-width: 440px; margin-bottom: 36px; }
   .hero-badges { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 40px; }
-  .badge { display: flex; align-items: center; gap: 8px; padding: 10px 18px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase; color:rgba(255,255,255,0.66); }
+  .badge { display: flex; align-items: center; gap: 8px; padding: 10px 18px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0; text-transform: none; color:rgba(255,255,255,0.66); }
   .badge .dot { width: 6px; height: 6px; background: var(--orange); flex-shrink: 0; }
   .hero-right { position: relative; overflow: hidden; background: #e8e6e2; }
   .hero-right img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .hero-overlay { position: absolute; inset: 0; background: linear-gradient(to right,rgba(15,15,15,0.45),transparent 55%); }
   .hero-floatbadge { position: absolute; bottom: 40px; right: 40px; background: rgba(15,15,15,0.88); border: 1px solid rgba(255,255,255,0.1); padding: 18px 28px; backdrop-filter: blur(10px); }
-  .hero-floatbadge-label { font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color:rgba(255,255,255,0.66); margin-bottom: 5px; }
+  .hero-floatbadge-label { font-size: 15px; letter-spacing: 0; text-transform: none; color:rgba(255,255,255,0.66); margin-bottom: 5px; }
   .hero-floatbadge-name { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 18px; color: white; letter-spacing: 0.08em; }
 
   /* ── PILLARS ── */
@@ -94,8 +94,8 @@
   .pillar:hover::before { transform:scaleX(1); }
   .pillar-num { font-family:'Barlow Condensed',sans-serif; font-weight:900; font-size:72px; color:rgba(232,114,26,0.07); line-height:1; position:absolute; top:16px; right:24px; }
   .pillar-icon { font-size:26px; margin-bottom:20px; display:block; }
-  .pillar h3 { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:22px; text-transform:uppercase; color:white; letter-spacing:0.03em; margin-bottom:12px; }
-  .pillar p { font-size:14px; font-weight:300; line-height:1.7; color:rgba(255,255,255,0.66); }
+  .pillar h3 { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:22px; text-transform: none; color:white; letter-spacing:0.03em; margin-bottom:12px; }
+  .pillar p { font-size:16px; font-weight:300; line-height:1.7; color:rgba(255,255,255,0.66); }
 
   /* ── RANGE GRID ── */
   .models { padding: 100px 80px; background: var(--white); }
@@ -109,11 +109,11 @@
   .mc-img-wrap { height: 280px; overflow: hidden; background: #f0eee9; position: relative; display: flex; align-items: center; justify-content: center; }
   .mc-img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; transition: transform 0.4s; }
   .mc-body { padding: 28px 32px 32px; border-top: 1px solid rgba(255,255,255,0.04); flex: 1; display: flex; flex-direction: column; }
-  .mc-num { font-size: 10px; font-weight: 700; letter-spacing: 0.25em; color: var(--orange); margin-bottom: 8px; }
-  .mc-std { display: inline-block; align-self: flex-start; margin-bottom: 12px; padding: 3px 9px; border: 1px solid rgba(255,255,255,0.12); font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color:rgba(255,255,255,0.66); }
-  .mc-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 24px; text-transform: uppercase; color: white; letter-spacing: 0.02em; margin-bottom: 12px; line-height: 1.05; }
-  .mc-desc { font-size: 14px; font-weight: 300; line-height: 1.65; color:rgba(255,255,255,0.66); }
-  .mc-cta { display: flex; align-items: center; gap: 8px; margin-top: 18px; font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--orange); opacity: 0.55; transform: translateY(3px); transition: opacity 0.3s, transform 0.3s; }
+  .mc-num { font-size: 15px; font-weight: 700; letter-spacing: 0; color: var(--orange); margin-bottom: 8px; }
+  .mc-std { display: inline-block; align-self: flex-start; margin-bottom: 12px; padding: 3px 9px; border: 1px solid rgba(255,255,255,0.12); font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0; text-transform: none; color:rgba(255,255,255,0.66); }
+  .mc-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 24px; text-transform: none; color: white; letter-spacing: 0.02em; margin-bottom: 12px; line-height: 1.05; }
+  .mc-desc { font-size: 16px; font-weight: 300; line-height: 1.65; color:rgba(255,255,255,0.66); }
+  .mc-cta { display: flex; align-items: center; gap: 8px; margin-top: 18px; font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0; text-transform: none; color: var(--orange); opacity: 0.55; transform: translateY(3px); transition: opacity 0.3s, transform 0.3s; }
   .mc-cta::after { content: '→'; }
 
   /* ── FEATURE DEEP-DIVE ── */
@@ -125,42 +125,42 @@
   .feat-item { display: flex; gap: 20px; padding: 26px 0; border-bottom: 1px solid rgba(255,255,255,0.06); transition: padding-left 0.3s; }
   .feat-item:hover { padding-left: 8px; }
   .feat-icon { width: 40px; height: 40px; background: rgba(232,114,26,0.08); border: 1px solid rgba(232,114,26,0.25); display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0; margin-top: 3px; }
-  .feat-item h4 { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 17px; text-transform: uppercase; color: white; letter-spacing: 0.04em; margin-bottom: 5px; }
-  .feat-item p { font-size: 13px; font-weight: 300; line-height: 1.6; color:rgba(255,255,255,0.66); }
+  .feat-item h4 { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 17px; text-transform: none; color: white; letter-spacing: 0.04em; margin-bottom: 5px; }
+  .feat-item p { font-size: 16px; font-weight: 300; line-height: 1.6; color:rgba(255,255,255,0.66); }
 
   /* ── APPLICATIONS ── */
   .apps { padding: 100px 80px; background: var(--white); }
   .apps-grid { display: grid; grid-template-columns: repeat(5,1fr); gap: 3px; margin-top: 56px; }
   .app-card { background: var(--white); border: 1px solid rgba(0,0,0,0.08); padding: 36px 28px; position: relative; transition: border-color 0.3s, transform 0.3s; }
   .app-card:hover { border-color: var(--orange); transform: translateY(-4px); }
-  .app-stage { font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--orange); margin-bottom: 18px; }
-  .app-card h4 { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 19px; text-transform: uppercase; color: var(--black); letter-spacing: 0.02em; margin-bottom: 10px; line-height: 1.1; }
-  .app-card p { font-size: 13px; font-weight: 300; line-height: 1.6; color:#5c5c5c; }
+  .app-stage { font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: 16px; letter-spacing: 0; text-transform: none; color: var(--orange); margin-bottom: 18px; }
+  .app-card h4 { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 19px; text-transform: none; color: var(--black); letter-spacing: 0.02em; margin-bottom: 10px; line-height: 1.1; }
+  .app-card p { font-size: 16px; font-weight: 300; line-height: 1.6; color:#5c5c5c; }
 
   /* ── SPEC TABLE ── */
   .compare { padding: 100px 80px; background: var(--dark); }
   .compare-table { width: 100%; border-collapse: collapse; margin-top: 52px; }
-  .compare-table th { background: var(--black); color: white; padding: 18px 24px; font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; text-align: left; border-bottom: 2px solid var(--orange); }
-  .compare-table td { padding: 18px 24px; font-size: 14px; border-bottom: 1px solid rgba(255,255,255,0.07); color:rgba(255,255,255,0.66); vertical-align: middle; font-weight: 300; }
+  .compare-table th { background: var(--black); color: white; padding: 18px 24px; font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; text-align: left; border-bottom: 2px solid var(--orange); }
+  .compare-table td { padding: 18px 24px; font-size: 16px; border-bottom: 1px solid rgba(255,255,255,0.07); color:rgba(255,255,255,0.66); vertical-align: middle; font-weight: 300; }
   .compare-table td:first-child { font-weight: 600; color: white; font-family: 'Barlow Condensed',sans-serif; font-size: 16px; letter-spacing: 0.02em; }
   .compare-table tr:hover td { background: rgba(232,114,26,0.05); }
-  .compare-table .std-pill { font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 12px; letter-spacing: 0.1em; color: var(--orange); }
+  .compare-table .std-pill { font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0; color: var(--orange); }
 
   /* ── FAQ ── */
   .faq { padding: 100px 80px; background: var(--white); }
   .faq-wrap { max-width: 920px; margin-top: 48px; }
   .faq-item { border-bottom: 1px solid rgba(0,0,0,0.1); }
-  .faq-item summary { list-style: none; cursor: pointer; padding: 28px 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: clamp(18px,1.8vw,24px); text-transform: uppercase; color: var(--black); letter-spacing: 0.01em; transition: color 0.2s; }
+  .faq-item summary { list-style: none; cursor: pointer; padding: 28px 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: clamp(18px,1.8vw,24px); text-transform: none; color: var(--black); letter-spacing: 0.01em; transition: color 0.2s; }
   .faq-item summary::-webkit-details-marker { display: none; }
   .faq-item summary:hover { color: var(--orange); }
   .faq-item summary .sign { font-family: 'Barlow',sans-serif; font-weight: 300; font-size: 30px; color: var(--orange); flex-shrink: 0; transition: transform 0.3s; line-height: 1; }
   .faq-item[open] summary .sign { transform: rotate(45deg); }
-  .faq-item .faq-a { padding: 0 60px 30px 0; font-size: 15px; font-weight: 300; line-height: 1.8; color: #555; }
+  .faq-item .faq-a { padding: 0 60px 30px 0; font-size: 16px; font-weight: 300; line-height: 1.8; color: #555; }
 
   /* ── FORM ── */
   .form-section { background: var(--black); padding: 100px 80px; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
   .form-section p { color:rgba(255,255,255,0.66); margin-top: 16px; font-size: 16px; font-weight: 300; line-height: 1.8; max-width: 420px; }
-  .form-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 32px; text-transform: uppercase; color: white; margin-bottom: 32px; }
+  .form-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 32px; text-transform: none; color: white; margin-bottom: 32px; }
 
   @media (max-width: 1100px) {
     .hero { grid-template-columns: 1fr; }
@@ -176,8 +176,9 @@
   }
 </style>
 <link rel="stylesheet" href="/kymera-base.css">
+<link rel="stylesheet" href="/inner.css">
 </head>
-<body>
+<body class="in">
 <!--nav-->
 <a class="skip" href="#content">Skip to content</a>
 <nav aria-label="Main">
@@ -212,7 +213,7 @@
     </div>
     <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;">
       <a href="#request" class="btn-primary">Request a Quote</a>
-      <a href="#range" style="color:rgba(255,255,255,0.66);text-decoration:none;font-family:'Barlow',sans-serif;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;display:flex;align-items:center;gap:8px;" onmouseover="this.style.color='#E8721A'" onmouseout="this.style.color='rgba(255,255,255,0.5)'">View Instruments →</a>
+      <a href="#range" style="color:rgba(255,255,255,0.66);text-decoration:none;font-family:'Barlow',sans-serif;font-size:13px;letter-spacing:0;text-transform:none;display:flex;align-items:center;gap:8px;" onmouseover="this.style.color='#E8721A'" onmouseout="this.style.color='rgba(255,255,255,0.5)'">View Instruments</a>
     </div>
   </div>
   <div class="hero-right">
@@ -348,7 +349,7 @@
         <div><h4>Bench or Line</h4><p>Compact and portable, the ST300 works equally well in the QC laboratory and at the point of selection on the production floor.</p></div>
       </div>
     </div>
-    <div style="margin-top:36px;display:flex;gap:16px;flex-wrap:wrap;"><a href="/softness-tester-st300" class="btn-primary">Full ST300 Page</a><a href="#request" class="btn-outline">Request Specs</a></div>
+    <div style="margin-top:36px;display:flex;gap:16px;flex-wrap:wrap;"><a href="/softness-tester-st300" class="btn-primary">Full ST300 Page</a><a href="#request" class="btn-outline-dark">Request Specs</a></div>
   </div>
 </section>
 
@@ -445,7 +446,7 @@
 <section class="form-section" id="request">
   <div class="reveal">
     <div class="section-label"><div class="section-label-line"></div><span>Get in Touch</span></div>
-    <h2 class="section-title">Request<br>Information</h2>
+    <h2 class="section-title" style="color:#fff">Request information</h2>
     <p>Tell us which instrument you are interested in and our team will get back to you with pricing, specifications and availability.</p>
   </div>
   <div class="reveal reveal-delay-1">
@@ -470,7 +471,7 @@
         </div>
         <div class="form-field full"><label for="fld-6">Message</label><textarea id="fld-6" name="message" placeholder="Tell us about your process, materials and what you need to measure..."></textarea></div>
       </div>
-      <button type="submit" class="form-submit">Send Request →</button>
+      <button type="submit" class="form-submit">Send Request</button>
       <div class="form-success" id="form-success">✓ Thank you! We will contact you as soon as possible.</div>
     </form>
   </div>

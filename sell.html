@@ -24,41 +24,41 @@
 <style>
   .sell-hero{padding-top:108px;background:var(--black)}
   .sell-hero-inner{padding:80px 80px 70px;display:grid;grid-template-columns:1.15fr 1fr;gap:80px;align-items:end}
-  .sell-hero h1{font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:clamp(56px,6vw,92px);line-height:0.92;color:white;text-transform:uppercase;margin-bottom:24px}
+  .sell-hero h1{font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:clamp(56px,6vw,92px);line-height:0.92;color:white;text-transform: none;margin-bottom:24px}
   .sell-hero h1 em{color:var(--orange);font-style:normal}
   .sell-hero p{font-size:17px;font-weight:300;line-height:1.7;color:rgba(255,255,255,0.66);max-width:480px}
   .sell-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,0.08)}
   .ss-item{background:var(--black);padding:28px 24px}
   .ss-num{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:40px;color:var(--orange);line-height:1}
-  .ss-lab{font-size:11px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.66);margin-top:8px}
+  .ss-lab{font-size:15px;font-weight:600;letter-spacing: 0;text-transform: none;color:rgba(255,255,255,0.66);margin-top:8px}
   .how-sell{padding:100px 80px;background:var(--white)}
   .steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(0,0,0,0.08);margin-top:48px}
   .step-card{background:var(--white);padding:36px 30px 40px}
-  .step-n{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:13px;letter-spacing:0.2em;color:var(--orange);margin-bottom:18px}
-  .step-card h4{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;text-transform:uppercase;color:var(--black);margin-bottom:10px;line-height:1.1}
-  .step-card p{font-size:14px;font-weight:300;line-height:1.7;color:#666}
+  .step-n{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:16px;letter-spacing: 0;color:var(--orange);margin-bottom:18px}
+  .step-card h4{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;text-transform: none;color:var(--black);margin-bottom:10px;line-height:1.1}
+  .step-card p{font-size:16px;font-weight:300;line-height:1.7;color:#666}
   .sell-form-section{padding:100px 80px;background:var(--dark);display:grid;grid-template-columns:1fr 1.5fr;gap:80px}
   .sf-left h2{color:white}
   .sf-left p{font-size:16px;font-weight:300;line-height:1.8;color:rgba(255,255,255,0.66);margin-top:20px;max-width:360px}
   .sf-notes{display:flex;flex-direction:column;margin-top:40px}
   .sfn-item{display:flex;gap:16px;align-items:flex-start;padding:20px 0;border-bottom:1px solid rgba(255,255,255,0.07)}
   .sfn-dot{width:8px;height:8px;background:var(--orange);flex-shrink:0;margin-top:7px}
-  .sfn-item h5{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;text-transform:uppercase;color:white;letter-spacing:0.04em;margin-bottom:4px}
-  .sfn-item p{font-size:13px;font-weight:300;line-height:1.6;color:rgba(255,255,255,0.66)}
-  .sf-right .form-title{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:36px;text-transform:uppercase;color:white;margin-bottom:36px}
+  .sfn-item h5{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;text-transform: none;color:white;letter-spacing:0.04em;margin-bottom:4px}
+  .sfn-item p{font-size:16px;font-weight:300;line-height:1.6;color:rgba(255,255,255,0.66)}
+  .sf-right .form-title{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:36px;text-transform: none;color:white;margin-bottom:36px}
   .sf-right label{color:rgba(255,255,255,0.66)}
   .sf-right input,.sf-right select,.sf-right textarea{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.12);color:white}
   .sf-right input:focus,.sf-right select:focus,.sf-right textarea:focus{border-color:var(--orange);outline:none}
   .sf-right select option{background:var(--dark);color:white}
-  .sf-hint{font-size:12px;font-weight:300;line-height:1.6;color:rgba(255,255,255,0.66);margin-top:18px}
+  .sf-hint{font-size:15px;font-weight:300;line-height:1.6;color:rgba(255,255,255,0.66);margin-top:18px}
   .wanted{padding:100px 80px;background:var(--white)}
   .wanted-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(0,0,0,0.08);margin-top:40px}
-  .wanted-item{background:var(--white);padding:24px 26px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:17px;text-transform:uppercase;color:var(--black);letter-spacing:0.03em}
-  .wanted-item span{display:block;font-family:'Barlow',sans-serif;font-weight:300;font-size:13px;text-transform:none;letter-spacing:0;color:#5c5c5c;margin-top:6px}
+  .wanted-item{background:var(--white);padding:24px 26px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:17px;text-transform: none;color:var(--black);letter-spacing:0.03em}
+  .wanted-item span{display:block;font-family:'Barlow',sans-serif;font-weight:300;font-size:16px;text-transform:none;letter-spacing:0;color:#5c5c5c;margin-top:6px}
   .cta-band{background:var(--orange);padding:60px 80px;display:flex;align-items:center;justify-content:space-between;gap:40px}
-  .cta-band h3{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:42px;text-transform:uppercase;color:white;line-height:1}
-  .cta-band p{font-size:15px;font-weight:300;color:rgba(255,255,255,0.75);margin-top:8px;max-width:500px}
-  .btn-white{background:white;color:var(--orange);padding:16px 36px;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:14px;letter-spacing:0.15em;text-transform:uppercase;transition:background 0.2s;white-space:nowrap}
+  .cta-band h3{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:42px;text-transform: none;color:white;line-height:1}
+  .cta-band p{font-size:16px;font-weight:300;color:rgba(255,255,255,0.75);margin-top:8px;max-width:500px}
+  .btn-white{background:white;color:var(--orange);padding:16px 36px;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;letter-spacing: 0;text-transform: none;transition:background 0.2s;white-space:nowrap}
   .btn-white:hover{background:#f0f0f0}
   a{color:var(--orange);text-decoration:none}a:hover{color:#c25e12}
   @media(max-width:900px){
@@ -68,8 +68,9 @@
   }
 </style>
 <link rel="stylesheet" href="/kymera-base.css">
+<link rel="stylesheet" href="/inner.css">
 </head>
-<body>
+<body class="in">
 <!--nav-->
 <a class="skip" href="#content">Skip to content</a>
 <nav aria-label="Main">
@@ -175,7 +176,7 @@
         <div class="form-field full"><label>Photos (up to 3, max 8 MB total)</label><div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;"><input type="file" name="photo1" accept="image/*"><input type="file" name="photo2" accept="image/*"><input type="file" name="photo3" accept="image/*"></div></div>
         <div class="form-field full"><label for="sm-notes">Notes</label><textarea id="sm-notes" name="notes" placeholder="Hours of use, upgrades, reason for sale, availability for collection..." style="min-height:120px;"></textarea></div>
       </div>
-      <button type="submit" class="form-submit">Send Machine Details →</button>
+      <button type="submit" class="form-submit">Send Machine Details</button>
       <div class="sf-hint">Your details go straight to our team — we reply within 24 hours. Prefer WhatsApp? Send the same details and photos to <a href="https://wa.me/393205731618" target="_blank" rel="noopener">+39 320 573 1618</a>.</div>
       <div class="form-success" id="form-success">✓ Thank you — your machine details have been sent. We will reply within 24 hours.</div>
     </form>
@@ -202,7 +203,7 @@
     <h3>Not sure what your machine is worth?</h3>
     <p>Send us two photos and the nameplate. We will come back with a realistic figure within 24 hours.</p>
   </div>
-  <a href="mailto:info@kymeragroup.it?cc=alessandro@kymeragroup.it&amp;subject=Machine%20Valuation%20Request" class="btn-white">Ask for a Valuation →</a>
+  <a href="mailto:info@kymeragroup.it?cc=alessandro@kymeragroup.it&amp;subject=Machine%20Valuation%20Request" class="btn-white">Ask for a Valuation</a>
 </div>
 
 <!--footer-->

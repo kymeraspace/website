@@ -53,14 +53,14 @@
   .pm-eyebrow { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
   .pm-eyebrow-line { width: 24px; height: 2px; background: var(--orange, #E8721A); }
   .pm-eyebrow span {
-    font-size: 10px; font-weight: 600; letter-spacing: 0.3em;
-    text-transform: uppercase; color: var(--orange, #E8721A);
+    font-size: 15px; font-weight: 600; letter-spacing: 0;
+    text-transform: none; color: var(--orange, #E8721A);
     font-family: 'Barlow', sans-serif;
   }
   .pm-title {
     font-family: 'Barlow Condensed', sans-serif; font-weight: 800;
     font-size: 28px; line-height: 1.1; color: white;
-    text-transform: uppercase; letter-spacing: -0.005em;
+    text-transform: none; letter-spacing: -0.005em;
     margin-bottom: 12px; word-break: break-word;
   }
   .pm-text {
@@ -76,9 +76,9 @@
   .pm-specs li {
     display: flex; justify-content: space-between; align-items: center;
     padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,0.06);
-    font-family: 'Barlow', sans-serif; font-size: 12px;
+    font-family: 'Barlow', sans-serif; font-size: 15px;
   }
-  .pm-specs li span:first-child { color:rgba(255,255,255,0.66); font-weight: 400; letter-spacing: 0.05em; text-transform: uppercase; font-size: 11px; }
+  .pm-specs li span:first-child { color:rgba(255,255,255,0.66); font-weight: 400; letter-spacing: 0.05em; text-transform: none; font-size: 15px; }
   .pm-specs li span:last-child  { color: white; font-weight: 600; }
   .pm-meta {
     display: flex; flex-direction: column; gap: 9px; margin-bottom: 22px;
@@ -86,7 +86,7 @@
   }
   .pm-meta-row {
     display: flex; align-items: center; gap: 10px;
-    font-size: 12px; color:rgba(255,255,255,0.66);
+    font-size: 15px; color:rgba(255,255,255,0.66);
     font-family: 'Barlow', sans-serif;
   }
   .pm-meta-row .dot { width: 6px; height: 6px; background: var(--orange, #E8721A); flex-shrink: 0; }
@@ -95,7 +95,7 @@
     background: var(--orange, #E8721A); color: white; text-decoration: none;
     padding: 16px 28px; text-align: center;
     font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
-    font-size: 14px; letter-spacing: 0.15em; text-transform: uppercase;
+    font-size: 14px; letter-spacing: 0.15em; text-transform: none;
     transition: background 0.2s;
     display: flex; align-items: center; justify-content: center; gap: 10px;
   }
@@ -125,7 +125,7 @@
           <div class="pm-meta-row"><div class="dot"></div><span>Worldwide shipping available</span></div>
         </div>
         <div class="pm-actions">
-          <a id="km-pm-mail" href="mailto:info@kymeragroup.it" class="pm-btn-primary">✉ Request a Quote by Email</a>
+          <a id="km-pm-mail" href="mailto:info@kymeragroup.it" class="pm-btn-primary">Request a Quote by Email</a>
         </div>
       </div>
     </div>

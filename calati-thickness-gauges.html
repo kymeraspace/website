@@ -27,17 +27,17 @@
 <style>
   .hero { padding-top: 108px; background: var(--black); display: grid; grid-template-columns: 1fr 1fr; min-height: 100vh; overflow: hidden; }
   .hero-left { padding: 80px 60px 80px 80px; display: flex; flex-direction: column; justify-content: center; z-index: 2; }
-  .hero h1 { font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: clamp(56px,6vw,88px); line-height: 0.95; color: white; text-transform: uppercase; margin-bottom: 20px; }
+  .hero h1 { font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: clamp(56px,6vw,88px); line-height: 0.95; color: white; text-transform: none; margin-bottom: 20px; }
   .hero h1 em { color: var(--orange); font-style: normal; }
   .hero-sub { font-size: 16px; font-weight: 300; line-height: 1.7; color:rgba(255,255,255,0.66); max-width: 420px; margin-bottom: 36px; }
   .hero-badges { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 40px; }
-  .badge { display: flex; align-items: center; gap: 8px; padding: 10px 18px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase; color:rgba(255,255,255,0.66); }
+  .badge { display: flex; align-items: center; gap: 8px; padding: 10px 18px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0; text-transform: none; color:rgba(255,255,255,0.66); }
   .badge .dot { width: 6px; height: 6px; background: var(--orange); flex-shrink: 0; }
   .hero-right { position: relative; overflow: hidden; background: var(--dark); }
   .hero-right img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .hero-overlay { position: absolute; inset: 0; background: linear-gradient(to right,rgba(15,15,15,0.45),transparent 60%); }
   .calati-badge { position: absolute; bottom: 40px; right: 40px; background: rgba(15,15,15,0.88); border: 1px solid rgba(255,255,255,0.1); padding: 18px 28px; backdrop-filter: blur(10px); }
-  .calati-badge-label { font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color:rgba(255,255,255,0.66); margin-bottom: 4px; }
+  .calati-badge-label { font-size: 15px; letter-spacing: 0; text-transform: none; color:rgba(255,255,255,0.66); margin-bottom: 4px; }
   .calati-badge-name { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 20px; color: white; letter-spacing: 0.1em; }
 
   /* PILLARS */
@@ -49,8 +49,8 @@
   .pillar:hover::before { transform:scaleX(1); }
   .pillar-num { font-family:'Barlow Condensed',sans-serif; font-weight:900; font-size:72px; color:rgba(232,114,26,0.07); line-height:1; position:absolute; top:16px; right:24px; }
   .pillar-icon { font-size:26px; margin-bottom:20px; display:block; }
-  .pillar h3 { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:22px; text-transform:uppercase; color:white; letter-spacing:0.03em; margin-bottom:12px; }
-  .pillar p { font-size:14px; font-weight:300; line-height:1.7; color:rgba(255,255,255,0.66); }
+  .pillar h3 { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:22px; text-transform: none; color:white; letter-spacing:0.03em; margin-bottom:12px; }
+  .pillar p { font-size:16px; font-weight:300; line-height:1.7; color:rgba(255,255,255,0.66); }
 
   /* MODELS */
   .models { padding: 100px 80px; background: var(--white); }
@@ -64,15 +64,15 @@
   .mc-img-wrap { height: 240px; overflow: hidden; background: #e8e6e2; position: relative; }
   .mc-img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; transition: transform 0.4s, filter 0.4s; }
   .mc-body { padding: 28px 32px 32px; border-top: 1px solid rgba(255,255,255,0.04); }
-  .mc-num { font-size: 10px; font-weight: 700; letter-spacing: 0.25em; color: var(--orange); margin-bottom: 8px; }
-  .mc-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 22px; text-transform: uppercase; color: white; letter-spacing: 0.03em; margin-bottom: 10px; line-height: 1.1; }
-  .mc-desc { font-size: 13px; font-weight: 300; line-height: 1.6; color:rgba(255,255,255,0.66); }
-  .mc-cta { display: flex; align-items: center; gap: 8px; margin-top: 16px; font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--orange); opacity: 0; transform: translateY(5px); transition: opacity 0.3s, transform 0.3s; }
+  .mc-num { font-size: 15px; font-weight: 700; letter-spacing: 0; color: var(--orange); margin-bottom: 8px; }
+  .mc-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 22px; text-transform: none; color: white; letter-spacing: 0.03em; margin-bottom: 10px; line-height: 1.1; }
+  .mc-desc { font-size: 16px; font-weight: 300; line-height: 1.6; color:rgba(255,255,255,0.66); }
+  .mc-cta { display: flex; align-items: center; gap: 8px; margin-top: 16px; font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0; text-transform: none; color: var(--orange); opacity: 0; transform: translateY(5px); transition: opacity 0.3s, transform 0.3s; }
   .mc-cta::after { content: '→'; }
   .mc-dims { margin-top: 18px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.06); }
-  .mc-dims-label { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color:rgba(255,255,255,0.66); font-family: 'Barlow Condensed',sans-serif; font-weight: 600; display: block; margin-bottom: 10px; }
+  .mc-dims-label { font-size: 15px; letter-spacing: 0; text-transform: none; color:rgba(255,255,255,0.66); font-family: 'Barlow Condensed',sans-serif; font-weight: 600; display: block; margin-bottom: 10px; }
   .mc-dims-list { display: flex; flex-wrap: wrap; gap: 6px; }
-  .mc-dim-link { display: inline-block; padding: 5px 12px; border: 1px solid rgba(232,114,26,0.35); color: var(--orange); font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.1em; text-decoration: none; transition: background 0.2s, color 0.2s, border-color 0.2s; }
+  .mc-dim-link { display: inline-block; padding: 5px 12px; border: 1px solid rgba(232,114,26,0.35); color: var(--orange); font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 0; text-decoration: none; transition: background 0.2s, color 0.2s, border-color 0.2s; }
   .mc-dim-link:hover { background: var(--orange); color: white; border-color: var(--orange); }
 
   /* FEATURES */
@@ -85,30 +85,31 @@
   .feat-item { display: flex; gap: 20px; padding: 28px 0; border-bottom: 1px solid rgba(255,255,255,0.06); transition: padding-left 0.3s; }
   .feat-item:hover { padding-left: 8px; }
   .feat-icon { width: 40px; height: 40px; background: rgba(232,114,26,0.08); border: 1px solid rgba(232,114,26,0.25); display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0; margin-top: 3px; }
-  .feat-item h4 { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 17px; text-transform: uppercase; color: white; letter-spacing: 0.04em; margin-bottom: 5px; }
-  .feat-item p { font-size: 13px; font-weight: 300; line-height: 1.6; color:rgba(255,255,255,0.66); }
+  .feat-item h4 { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 17px; text-transform: none; color: white; letter-spacing: 0.04em; margin-bottom: 5px; }
+  .feat-item p { font-size: 16px; font-weight: 300; line-height: 1.6; color:rgba(255,255,255,0.66); }
 
   /* COMPARISON TABLE */
   .compare { padding: 100px 80px; background: var(--white); }
   .compare-table { width: 100%; border-collapse: collapse; margin-top: 56px; }
-  .compare-table th { background: var(--dark); color: white; padding: 20px 28px; font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 14px; letter-spacing: 0.15em; text-transform: uppercase; text-align: left; border-right: 1px solid rgba(255,255,255,0.06); }
-  .compare-table th:first-child { background: var(--black); color:rgba(255,255,255,0.66); font-size: 11px; }
+  .compare-table th { background: var(--dark); color: white; padding: 20px 28px; font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; text-align: left; border-right: 1px solid rgba(255,255,255,0.06); }
+  .compare-table th:first-child { background: var(--black); color:rgba(255,255,255,0.66); font-size: 15px; }
   .compare-table th.highlight { background: var(--orange); }
-  .compare-table td { padding: 16px 28px; font-size: 14px; border-bottom: 1px solid rgba(0,0,0,0.06); border-right: 1px solid rgba(0,0,0,0.06); color: #444; vertical-align: middle; }
-  .compare-table td:first-child { font-weight: 600; color: #222; font-size: 13px; letter-spacing: 0.05em; background: rgba(0,0,0,0.02); }
+  .compare-table td { padding: 16px 28px; font-size: 16px; border-bottom: 1px solid rgba(0,0,0,0.06); border-right: 1px solid rgba(0,0,0,0.06); color: #444; vertical-align: middle; }
+  .compare-table td:first-child { font-weight: 600; color: #222; font-size: 16px; letter-spacing: 0; background: rgba(0,0,0,0.02); }
   .compare-table tr:hover td { background: rgba(232,114,26,0.03); }
   .check { color: var(--orange); font-size: 16px; font-weight: 700; }
-  .cross { color: #ccc; font-size: 14px; }
+  .cross { color: #ccc; font-size: 16px; }
 
   /* FORM */
   .form-section { background: var(--dark); padding: 100px 80px; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
   .form-section h2 { color: white; }
   .form-section p { color:rgba(255,255,255,0.66); margin-top: 16px; font-size: 16px; font-weight: 300; line-height: 1.8; max-width: 420px; }
-  .form-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 32px; text-transform: uppercase; color: white; margin-bottom: 32px; }
+  .form-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 32px; text-transform: none; color: white; margin-bottom: 32px; }
 </style>
 <link rel="stylesheet" href="/kymera-base.css">
+<link rel="stylesheet" href="/inner.css">
 </head>
-<body>
+<body class="in">
 <!--nav-->
 <a class="skip" href="#content">Skip to content</a>
 <nav aria-label="Main">
@@ -143,7 +144,7 @@
     </div>
     <div style="display:flex;gap:16px;">
       <a href="#request" class="btn-primary">Request a Quote</a>
-      <a href="#models" style="color:rgba(255,255,255,0.66);text-decoration:none;font-family:'Barlow',sans-serif;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;display:flex;align-items:center;gap:8px;" onmouseover="this.style.color='#E8721A'" onmouseout="this.style.color='rgba(255,255,255,0.5)'">View Models →</a>
+      <a href="#models" style="color:rgba(255,255,255,0.66);text-decoration:none;font-family:'Barlow',sans-serif;font-size:13px;letter-spacing:0;text-transform:none;display:flex;align-items:center;gap:8px;" onmouseover="this.style.color='#E8721A'" onmouseout="this.style.color='rgba(255,255,255,0.5)'">View Models</a>
     </div>
   </div>
   <div class="hero-right">
@@ -185,7 +186,7 @@
   </div>
 </div>
 <style>
-  .novelty-tag { display: inline-block; background: var(--orange); color: white; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; padding: 3px 8px; margin-bottom: 16px; }
+  .novelty-tag { display: inline-block; background: var(--orange); color: white; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 0; text-transform: none; padding: 3px 8px; margin-bottom: 16px; }
   .novelties-header { background: var(--dark); padding: 60px 80px 40px; border-bottom: 1px solid rgba(255,255,255,0.05); }
 </style>
 
@@ -287,7 +288,7 @@ All Calati gauges are made in Italy, designed specifically for the technical req
     <h2 class="section-title" style="color:white;">Need a Part<br>for Your <em style="color:var(--orange);font-style:normal;">Calati?</em></h2>
     <p>We stock a full range of original Calati spare parts and accessories — contacts, dial faces, springs, measuring tips and more. Whatever you need, we can get it fast.</p>
     <div class="sp-actions">
-      <a href="#request" class="btn-primary">Order Now →</a>
+      <a href="#request" class="btn-primary">Order Now</a>
       <a href="#request" class="sp-ghost">See what you need</a>
     </div>
   </div>
@@ -304,12 +305,12 @@ All Calati gauges are made in Italy, designed specifically for the technical req
   }
   .spare-parts-section p { font-size: 16px; font-weight: 300; line-height: 1.8; color:rgba(255,255,255,0.66); margin-top: 20px; margin-bottom: 40px; max-width: 440px; }
   .sp-actions { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
-  .sp-ghost { color:rgba(255,255,255,0.66); text-decoration: none; font-family: 'Barlow',sans-serif; font-weight: 500; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; display: flex; align-items: center; gap: 8px; transition: color 0.2s; }
+  .sp-ghost { color:rgba(255,255,255,0.66); text-decoration: none; font-family: 'Barlow',sans-serif; font-weight: 500; font-size: 16px; letter-spacing: 0; text-transform: none; display: flex; align-items: center; gap: 8px; transition: color 0.2s; }
   .sp-ghost::after { content: '→'; }
   .sp-ghost:hover { color: var(--orange); }
   .sp-right { position: relative; }
   .sp-right img { width: 100%; display: block; }
-  .sp-img-label { margin-top: 12px; font-size: 11px; color:rgba(255,255,255,0.66); letter-spacing: 0.1em; text-transform: uppercase; font-family: 'Barlow Condensed',sans-serif; }
+  .sp-img-label { margin-top: 12px; font-size: 15px; color:rgba(255,255,255,0.66); letter-spacing: 0; text-transform: none; font-family: 'Barlow Condensed',sans-serif; }
 </style>
 
 <!-- FEATURES -->
@@ -374,7 +375,7 @@ All Calati gauges are made in Italy, designed specifically for the technical req
         </div>
         <div class="form-field full"><label for="fld-6">Message</label><textarea id="fld-6" name="message" placeholder="Tell us about your machine type, production volume and specific requirements..."></textarea></div>
       </div>
-      <button type="submit" class="form-submit">Send Request →</button>
+      <button type="submit" class="form-submit">Send Request</button>
       <div class="form-success" id="form-success">✓ Thank you! We will contact you as soon as possible.</div>
     </form>
   </div>

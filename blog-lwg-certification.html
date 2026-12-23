@@ -33,12 +33,12 @@
   /* full square infographic instead of cropped 16:8 banner */
   .art-feature-img.square { max-width: 760px; }
   .art-feature-img.square img { aspect-ratio: auto; object-fit: contain; background: #0d0d0d; }
-  .art-feature-cap { max-width: 760px; margin: 12px auto 0; padding: 0 40px; font-family: 'Barlow Condensed',sans-serif; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color:rgba(255,255,255,0.66); }
+  .art-feature-cap { max-width: 760px; margin: 12px auto 0; padding: 0 40px; font-family: 'Barlow Condensed',sans-serif; font-size: 15px; letter-spacing: 0; text-transform: none; color:rgba(255,255,255,0.66); }
   /* rating table */
   .rating-table { width: 100%; border-collapse: collapse; margin: 8px 0 28px; }
-  .rating-table th { text-align: left; font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color:#5c5c5c; padding: 0 0 12px; border-bottom: 2px solid #e3ded4; }
+  .rating-table th { text-align: left; font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 0; text-transform: none; color:#5c5c5c; padding: 0 0 12px; border-bottom: 2px solid #e3ded4; }
   .rating-table td { padding: 16px 0; border-bottom: 1px solid #ece8df; font-size: 16px; color: #2a2a2a; }
-  .rating-table td.r-name { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 21px; letter-spacing: 0.02em; text-transform: uppercase; }
+  .rating-table td.r-name { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 21px; letter-spacing: 0.02em; text-transform: none; }
   .rating-table td.r-score { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 18px; color: var(--black); }
   .r-gold { color: #C79A3B; }
   .r-silver { color: #9aa0a6; }
@@ -46,8 +46,9 @@
   .r-audited { color: #b0b0b0; }
 </style>
 <link rel="stylesheet" href="/kymera-base.css">
+<link rel="stylesheet" href="/inner.css">
 </head>
-<body>
+<body class="in">
 <!--nav-->
 <a class="skip" href="#content">Skip to content</a>
 <nav aria-label="Main">
@@ -209,7 +210,7 @@
 <div class="art-cta reveal">
   <h3>Improve Your Environmental Score</h3>
   <p>Machinery and process upgrades that move the needle on the LWG audit's heaviest section.</p>
-  <a href="/contact" class="art-cta-btn">Get in touch →</a>
+  <a href="/contact" class="art-cta-btn">Get in touch</a>
 </div>
 
 <div class="contact-strip">

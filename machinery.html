@@ -27,12 +27,12 @@
 <style>
   .hero { padding-top: 108px; background: var(--black); display: grid; grid-template-columns: 1fr 1fr; min-height: 100vh; position: relative; overflow: hidden; }
   .hero-left { padding: 80px 60px 80px 80px; display: flex; flex-direction: column; justify-content: center; z-index: 2; }
-  .hero h1 { font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: clamp(60px,6vw,90px); line-height: 0.95; color: white; text-transform: uppercase; margin-bottom: 24px; }
+  .hero h1 { font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: clamp(60px,6vw,90px); line-height: 0.95; color: white; text-transform: none; margin-bottom: 24px; }
   .hero h1 em { color: var(--orange); font-style: normal; }
   .hero-sub { font-size: 16px; font-weight: 300; line-height: 1.7; color:rgba(255,255,255,0.66); max-width: 420px; margin-bottom: 40px; }
   .hero-stats { display: flex; gap: 40px; margin-top: 48px; padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.08); }
   .hero-stat-num { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 36px; color: var(--orange); }
-  .hero-stat-label { font-size: 12px; color:rgba(255,255,255,0.66); margin-top: 3px; }
+  .hero-stat-label { font-size: 15px; color:rgba(255,255,255,0.66); margin-top: 3px; }
   .hero-right { position: relative; overflow: hidden; }
   .hero-right img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .hero-collage { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 3px; width: 100%; height: 100%; background: #0c0c0c; }
@@ -40,7 +40,7 @@
   .hero-overlay { position: absolute; inset: 0; background: linear-gradient(to right,rgba(15,15,15,0.4),transparent 60%); }
 
   .sub-nav { background: var(--dark); border-bottom: 1px solid rgba(255,255,255,0.06); display: flex; padding: 0 80px; }
-  .sub-nav a { font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color:rgba(255,255,255,0.66); text-decoration: none; padding: 18px 24px; border-bottom: 2px solid transparent; transition: color 0.2s, border-color 0.2s; white-space: nowrap; }
+  .sub-nav a { font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 16px; letter-spacing: 0; text-transform: none; color:rgba(255,255,255,0.66); text-decoration: none; padding: 18px 24px; border-bottom: 2px solid transparent; transition: color 0.2s, border-color 0.2s; white-space: nowrap; }
   .sub-nav a:hover { color: white; }
   .sub-nav a.active { color: var(--orange); border-bottom-color: var(--orange); }
 
@@ -53,10 +53,10 @@
   .ov-img-wrap { height: 280px; overflow: hidden; }
   .ov-img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s, filter 0.4s; }
   .ov-body { padding: 32px 36px 36px; }
-  .ov-tag { font-size: 10px; font-weight: 600; letter-spacing: 0.25em; text-transform: uppercase; color: var(--orange); margin-bottom: 10px; }
-  .ov-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 28px; text-transform: uppercase; color: white; letter-spacing: 0.02em; margin-bottom: 12px; line-height: 1; }
-  .ov-desc { font-size: 14px; font-weight: 300; line-height: 1.7; color:rgba(255,255,255,0.66); }
-  .ov-cta { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--orange); opacity: 0; transform: translateY(6px); transition: opacity 0.3s, transform 0.3s; }
+  .ov-tag { font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--orange); margin-bottom: 10px; }
+  .ov-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 28px; text-transform: none; color: white; letter-spacing: 0.02em; margin-bottom: 12px; line-height: 1; }
+  .ov-desc { font-size: 16px; font-weight: 300; line-height: 1.7; color:rgba(255,255,255,0.66); }
+  .ov-cta { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; font-family: 'Barlow Condensed',sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0; text-transform: none; color: var(--orange); opacity: 0; transform: translateY(6px); transition: opacity 0.3s, transform 0.3s; }
   .ov-cta::after { content: '→'; }
 
   .ov-collage { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; width: 100%; height: 100%; background: #0c0c0c; transition: transform 0.4s, filter 0.4s; }
@@ -64,14 +64,15 @@
   .ov-card:hover .ov-collage { transform: scale(1.04); filter: brightness(0.7); }
 
   .sell-band { background: var(--orange); padding: 60px 80px; display: flex; align-items: center; justify-content: space-between; gap: 40px; }
-  .sell-band h3 { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 42px; text-transform: uppercase; color: white; line-height: 1; }
-  .sell-band p { font-size: 15px; font-weight: 300; color: rgba(255,255,255,0.75); margin-top: 8px; max-width: 500px; }
-  .btn-white { background: white; color: var(--orange); padding: 16px 36px; text-decoration: none; font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 14px; letter-spacing: 0.15em; text-transform: uppercase; transition: background 0.2s; white-space: nowrap; }
+  .sell-band h3 { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 42px; text-transform: none; color: white; line-height: 1; }
+  .sell-band p { font-size: 16px; font-weight: 300; color: rgba(255,255,255,0.75); margin-top: 8px; max-width: 500px; }
+  .btn-white { background: white; color: var(--orange); padding: 16px 36px; text-decoration: none; font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; transition: background 0.2s; white-space: nowrap; }
   .btn-white:hover { background: #f0f0f0; }
 </style>
 <link rel="stylesheet" href="/kymera-base.css">
+<link rel="stylesheet" href="/inner.css">
 </head>
-<body>
+<body class="in">
 <!--nav-->
 <a class="skip" href="#content">Skip to content</a>
 <nav aria-label="Main">
@@ -100,7 +101,7 @@
     <p class="hero-sub">From industrial splitting and shaving machines to precision laboratory equipment — we source, supply and support the full range of tannery machinery worldwide.</p>
     <div style="display:flex;gap:16px;">
       <a href="#overview" class="btn-primary">Explore Equipment</a>
-      <a href="/contact" style="color:rgba(255,255,255,0.66);text-decoration:none;font-family:'Barlow',sans-serif;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;display:flex;align-items:center;gap:8px;transition:color 0.2s;" onmouseover="this.style.color='#E8721A'" onmouseout="this.style.color='rgba(255,255,255,0.5)'">Get a Quote →</a>
+      <a href="/contact" style="color:rgba(255,255,255,0.66);text-decoration:none;font-family:'Barlow',sans-serif;font-size:13px;letter-spacing:0;text-transform:none;display:flex;align-items:center;gap:8px;transition:color 0.2s;" onmouseover="this.style.color='#E8721A'" onmouseout="this.style.color='rgba(255,255,255,0.5)'">Get a Quote</a>
     </div>
     <div class="hero-stats">
       <div><div class="hero-stat-num">20+</div><div class="hero-stat-label">Years sourcing machinery</div></div>
@@ -203,7 +204,7 @@
     <h3>Have a Machine<br>to Sell?</h3>
     <p>We help tanneries buy and sell used industrial machinery. Get in touch with our team and we'll handle the rest.</p>
   </div>
-  <a href="/sell" class="btn-white">List Your Machine →</a>
+  <a href="/sell" class="btn-white">List Your Machine</a>
 </div>
 
 <!-- CONTACT STRIP -->

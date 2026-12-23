@@ -27,15 +27,15 @@
 <style>
   .hero { padding-top: 108px; background: var(--black); display: grid; grid-template-columns: 1fr 1fr; min-height: 100vh; overflow: hidden; }
   .hero-left { padding: 80px 60px 80px 80px; display: flex; flex-direction: column; justify-content: center; z-index: 2; }
-  .hero h1 { font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: clamp(56px,6vw,88px); line-height: 0.95; color: white; text-transform: uppercase; margin-bottom: 20px; }
+  .hero h1 { font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: clamp(56px,6vw,88px); line-height: 0.95; color: white; text-transform: none; margin-bottom: 20px; }
   .hero h1 em { color: var(--orange); font-style: normal; }
   .hero-sub { font-size: 16px; font-weight: 300; line-height: 1.7; color:rgba(255,255,255,0.66); max-width: 420px; margin-bottom: 36px; }
   .hero-right { position: relative; overflow: hidden; }
   .hero-right img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .hero-overlay { position: absolute; inset: 0; background: linear-gradient(to right,rgba(15,15,15,0.45),transparent 60%); }
   .maxx-badge { position: absolute; bottom: 40px; right: 40px; background: rgba(15,15,15,0.85); border: 1px solid rgba(255,255,255,0.1); padding: 18px 28px; backdrop-filter: blur(10px); max-width: 280px; }
-  .maxx-label { font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--orange); margin-bottom: 6px; font-weight: 700; }
-  .maxx-name { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 20px; line-height: 1.1; color: white; letter-spacing: 0.06em; text-transform: uppercase; }
+  .maxx-label { font-size: 15px; letter-spacing: 0; text-transform: none; color: var(--orange); margin-bottom: 6px; font-weight: 700; }
+  .maxx-name { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 20px; line-height: 1.1; color: white; letter-spacing: 0.06em; text-transform: none; }
 
   /* BENEFITS */
   .benefits { background: var(--dark); padding: 100px 80px; }
@@ -43,12 +43,12 @@
   .benefit-list { display: flex; flex-direction: column; gap: 0; }
   .benefit-item { display: flex; align-items: flex-start; gap: 20px; padding: 28px 0; border-bottom: 1px solid rgba(255,255,255,0.06); transition: padding-left 0.3s; }
   .benefit-item:hover { padding-left: 8px; }
-  .benefit-check { width: 32px; height: 32px; background: rgba(232,114,26,0.1); border: 1px solid rgba(232,114,26,0.3); display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: var(--orange); font-size: 14px; margin-top: 3px; }
-  .benefit-item h4 { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 18px; text-transform: uppercase; color: white; letter-spacing: 0.04em; margin-bottom: 6px; }
-  .benefit-item p { font-size: 14px; font-weight: 300; line-height: 1.6; color:rgba(255,255,255,0.66); }
+  .benefit-check { width: 32px; height: 32px; background: rgba(232,114,26,0.1); border: 1px solid rgba(232,114,26,0.3); display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: var(--orange); font-size: 16px; margin-top: 3px; }
+  .benefit-item h4 { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 18px; text-transform: none; color: white; letter-spacing: 0.04em; margin-bottom: 6px; }
+  .benefit-item p { font-size: 16px; font-weight: 300; line-height: 1.6; color:rgba(255,255,255,0.66); }
   .benefit-visual { background: var(--dark2); padding: 52px; position: relative; overflow: hidden; }
   .benefit-visual img { width: 100%; display: block; }
-  .benefit-bg { position: absolute; top: -20px; right: -20px; font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: 140px; color: rgba(232,114,26,0.04); text-transform: uppercase; pointer-events: none; line-height: 1; }
+  .benefit-bg { position: absolute; top: -20px; right: -20px; font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: 140px; color: rgba(232,114,26,0.04); text-transform: none; pointer-events: none; line-height: 1; }
 
   /* HOW IT WORKS */
   .how { padding: 100px 80px; background: var(--white); }
@@ -61,8 +61,8 @@
   .step-body { padding: 32px 32px 36px; position: relative; flex: 1; }
   .step-num { font-family: 'Barlow Condensed',sans-serif; font-weight: 900; font-size: 80px; color: rgba(232,114,26,0.07); line-height: 1; position: absolute; top: 8px; right: 16px; }
   .step-icon { font-size: 24px; margin-bottom: 16px; display: block; color: var(--orange); }
-  .step h4 { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 18px; text-transform: uppercase; color: white; letter-spacing: 0.04em; margin-bottom: 12px; }
-  .step p { font-size: 13px; font-weight: 300; line-height: 1.6; color:rgba(255,255,255,0.66); }
+  .step h4 { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 18px; text-transform: none; color: white; letter-spacing: 0.04em; margin-bottom: 12px; }
+  .step p { font-size: 16px; font-weight: 300; line-height: 1.6; color:rgba(255,255,255,0.66); }
   .step::before { content:''; position:absolute; top:0; left:0; right:0; height:2px; background:var(--orange); transform:scaleX(0); transform-origin:left; transition:transform 0.3s; z-index: 2; }
   .step:hover::before { transform:scaleX(1); }
 
@@ -74,9 +74,9 @@
   .opt-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s; }
   .opt-card:hover .opt-img img { transform: scale(1.03); }
   .opt-body { padding: 36px 44px 44px; }
-  .opt-num { font-size: 11px; font-weight: 700; letter-spacing: 0.2em; color: var(--orange); margin-bottom: 16px; }
-  .opt-card h4 { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 22px; text-transform: uppercase; color: white; margin-bottom: 12px; }
-  .opt-card p { font-size: 14px; font-weight: 300; line-height: 1.7; color:rgba(255,255,255,0.66); }
+  .opt-num { font-size: 15px; font-weight: 700; letter-spacing: 0; color: var(--orange); margin-bottom: 16px; }
+  .opt-card h4 { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 22px; text-transform: none; color: white; margin-bottom: 12px; }
+  .opt-card p { font-size: 16px; font-weight: 300; line-height: 1.7; color:rgba(255,255,255,0.66); }
 
   /* VIDEOS */
   .videos { background: var(--dark); padding: 100px 80px; }
@@ -86,19 +86,20 @@
   .video-embed { position: relative; aspect-ratio: 16 / 9; background: #0a0a0a; overflow: hidden; }
   .video-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
   .video-meta { padding: 24px 28px 28px; }
-  .video-tag { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--orange); margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
+  .video-tag { font-family: 'Barlow Condensed',sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 0; text-transform: none; color: var(--orange); margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
   .video-tag::before { content:''; width: 6px; height: 6px; background: var(--orange); display: inline-block; }
-  .video-meta h4 { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 22px; text-transform: uppercase; color: white; letter-spacing: 0.02em; line-height: 1.15; margin-bottom: 8px; }
-  .video-meta p { font-size: 13px; font-weight: 300; line-height: 1.6; color:rgba(255,255,255,0.66); }
+  .video-meta h4 { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 22px; text-transform: none; color: white; letter-spacing: 0.02em; line-height: 1.15; margin-bottom: 8px; }
+  .video-meta p { font-size: 16px; font-weight: 300; line-height: 1.6; color:rgba(255,255,255,0.66); }
 
   /* FORM */
   .form-section { background: var(--white); padding: 100px 80px; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
   .form-left p { font-size: 16px; font-weight: 300; line-height: 1.8; color: #666; margin-top: 20px; margin-bottom: 32px; max-width: 440px; }
-  .form-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 32px; text-transform: uppercase; color: var(--black); margin-bottom: 32px; }
+  .form-title { font-family: 'Barlow Condensed',sans-serif; font-weight: 800; font-size: 32px; text-transform: none; color: var(--black); margin-bottom: 32px; }
 </style>
 <link rel="stylesheet" href="/kymera-base.css">
+<link rel="stylesheet" href="/inner.css">
 </head>
-<body>
+<body class="in">
 <!--nav-->
 <a class="skip" href="#content">Skip to content</a>
 <nav aria-label="Main">
@@ -126,7 +127,7 @@
     <p class="hero-sub">Electropneumatic hide stretching machine — the brilliant solution that helps cutting plants and tanneries identify micro-defects at an early stage, avoiding waste.</p>
     <div style="display:flex;gap:16px;flex-wrap:wrap;">
       <a href="#request" class="btn-primary">Request a Test</a>
-      <a href="#how" style="color:rgba(255,255,255,0.66);text-decoration:none;font-family:'Barlow',sans-serif;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;display:flex;align-items:center;gap:8px;" onmouseover="this.style.color='#E8721A'" onmouseout="this.style.color='rgba(255,255,255,0.5)'">How It Works →</a>
+      <a href="#how" style="color:rgba(255,255,255,0.66);text-decoration:none;font-family:'Barlow',sans-serif;font-size:13px;letter-spacing:0;text-transform:none;display:flex;align-items:center;gap:8px;" onmouseover="this.style.color='#E8721A'" onmouseout="this.style.color='rgba(255,255,255,0.5)'">How It Works</a>
     </div>
   </div>
   <div class="hero-right">
@@ -293,7 +294,7 @@
         <div class="form-field"><label for="fld-4">Company *</label><input id="fld-4" name="company" autocomplete="organization" type="text" required placeholder="Your Company"></div>
         <div class="form-field full"><label for="fld-5">Message</label><textarea id="fld-5" name="message" placeholder="Tell us about your production needs and volumes..."></textarea></div>
       </div>
-      <button type="submit" class="form-submit">Send Request →</button>
+      <button type="submit" class="form-submit">Send Request</button>
       <div class="form-success" id="form-success">✓ Thank you! We will contact you as soon as possible.</div>
     </form>
   </div>
